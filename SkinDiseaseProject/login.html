@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Login to Skin Nutrients Scanner." />
+  <meta name="author" content="Skin Nutrients Scanner" />
+  <title>Skin Nutrients Scanner — Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/login.css?v=5" />
+  <link rel="stylesheet" href="css/splash-screen.css?v=5" />
+  <link rel="stylesheet" href="css/theme.css?v=5" />
+  <link rel="stylesheet" href="css/polish.css?v=1" />
+  <link rel="stylesheet" href="css/animations.css?v=1" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+</head>
+<body>
+
+<div class="scroll-progress-bar"></div>
+<div class="splash-screen" id="splash">
+  <div class="splash-logo">🥗</div>
+  <div class="splash-text">Skin Nutrients Scanner</div>
+  <div class="progress-bar-container">
+    <div class="progress-bar"></div>
+  </div>
+  <div class="bouncing-dots">
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+  </div>
+</div>
+
+  <!-- Animated background layers -->
+  <div class="bg-scene">
+    <div class="stars"></div>
+    <div class="stars stars2"></div>
+    <div class="stars stars3"></div>
+    <div class="mountains">
+      <svg viewBox="0 0 1440 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,200 L120,100 L240,160 L360,60 L480,140 L600,80 L720,150 L840,50 L960,130 L1080,70 L1200,140 L1320,90 L1440,160 L1440,320 L0,320 Z" fill="#1a0a3c" opacity="0.9"/>
+      </svg>
+    </div>
+    <div class="trees">
+      <svg viewBox="0 0 1440 220" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,220 L0,160 L30,100 L60,160 L80,80 L110,160 L140,60 L170,160 L200,90 L230,160 L260,70 L290,160 L320,100 L350,160 L380,50 L410,160 L440,80 L470,160 L500,110 L530,160 L560,60 L590,160 L620,90 L650,160 L680,70 L710,160 L740,100 L770,160 L800,50 L830,160 L860,80 L890,160 L920,110 L950,160 L980,60 L1010,160 L1040,90 L1070,160 L1100,70 L1130,160 L1160,100 L1190,160 L1220,50 L1250,160 L1280,80 L1310,160 L1340,110 L1370,160 L1400,60 L1440,160 L1440,220 Z" fill="#0d0520"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Page content -->
+  <div class="page-wrap">
+
+    <!-- Project name header -->
+    <div class="site-brand">
+      <div class="brand-icon">🥗</div>
+      <div class="brand-text">
+        <span class="b-skin">Skin</span> <span class="b-detect">Nutrients</span> <span class="b-ai">Scanner</span>
+      </div>
+    </div>
+
+    <!-- Glass card -->
+    <div class="glass-card">
+
+      <!-- Tab switcher -->
+      <div class="tab-switcher">
+        <button class="tab-btn active" id="tab-login">Sign In</button>
+        <button class="tab-btn" id="tab-signup">Sign Up</button>
+        <div class="tab-indicator"></div>
+      </div>
+
+      <!-- ── Login form ── -->
+      <div id="login-form-wrap">
+        <div class="error-msg" id="error-msg"></div>
+        <form id="login-form" novalidate>
+
+          <div class="form-group">
+            <div class="input-wrap">
+              <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              <input class="form-input" type="email" id="email" placeholder="Email Address" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="input-wrap">
+              <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <input class="form-input" type="password" id="password" placeholder="Password" required />
+              <button type="button" class="toggle-pw" id="toggle-pw" aria-label="Toggle password">
+                <svg id="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label class="checkbox-label"><input type="checkbox" id="remember" /> Remember me</label>
+            <a href="#" class="forgot-link">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="btn-primary" id="login-btn">Sign In</button>
+        </form>
+
+        <div class="divider"><span>or</span></div>
+        <button class="btn-guest" id="guest-btn">Continue as Guest</button>
+      </div>
+
+      <!-- ── Sign-up form ── -->
+      <div id="signup-form-wrap" style="display:none;">
+        <div class="error-msg" id="signup-error-msg"></div>
+        <form id="signup-form" novalidate>
+
+          <div class="form-group">
+            <div class="input-wrap">
+              <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              <input class="form-input" type="text" id="su-name" placeholder="Full Name" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="input-wrap">
+              <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <input class="form-input" type="email" id="su-email" placeholder="Email Address" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="input-wrap">
+              <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.18 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.5 16z"/></svg>
+              <input class="form-input" type="tel" id="su-phone" placeholder="Phone Number" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="input-wrap">
+              <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <input class="form-input" type="password" id="su-password" placeholder="Password (min. 6 chars)" required />
+              <button type="button" class="toggle-pw" id="toggle-su-pw" aria-label="Toggle password">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label class="checkbox-label"><input type="checkbox" id="su-remember" /> Remember me</label>
+          </div>
+
+          <button type="submit" class="btn-primary">Create Account</button>
+        </form>
+      </div>
+
+      <!-- ── Success ── -->
+      <div class="success-box" id="success-box">
+        <div class="success-icon">✅</div>
+        <h2>You're in!</h2>
+        <p>Redirecting to Skin Nutrients Scanner…</p>
+        <a href="index.html" class="btn-primary" style="display:block;text-align:center;text-decoration:none;margin-top:0.5rem;">Go to App →</a>
+      </div>
+
+    </div><!-- /glass-card -->
+  </div><!-- /page-wrap -->
+
+<script>
+  // Tab switching
+  const tabLogin  = document.getElementById('tab-login');
+  const tabSignup = document.getElementById('tab-signup');
+  const indicator = document.querySelector('.tab-indicator');
+
+  tabLogin.addEventListener('click', () => {
+    tabLogin.classList.add('active'); tabSignup.classList.remove('active');
+    indicator.style.transform = 'translateX(0)';
+    document.getElementById('login-form-wrap').style.display  = 'block';
+    document.getElementById('signup-form-wrap').style.display = 'none';
+  });
+  tabSignup.addEventListener('click', () => {
+    tabSignup.classList.add('active'); tabLogin.classList.remove('active');
+    indicator.style.transform = 'translateX(100%)';
+    document.getElementById('signup-form-wrap').style.display = 'block';
+    document.getElementById('login-form-wrap').style.display  = 'none';
+  });
+
+  // Toggle password
+  function makeToggle(btnId, inputId) {
+    document.getElementById(btnId).addEventListener('click', () => {
+      const inp = document.getElementById(inputId);
+      inp.type = inp.type === 'password' ? 'text' : 'password';
+    });
+  }
+  makeToggle('toggle-pw', 'password');
+  makeToggle('toggle-su-pw', 'su-password');
+
+  // Load registered accounts
+  function getAccounts() {
+    return JSON.parse(localStorage.getItem('skinnutrientsscanner-accounts') || '{}');
+  }
+
+  // Save registered accounts
+  function saveAccount(acc) {
+    const accounts = getAccounts();
+    accounts[acc.email.toLowerCase()] = acc;
+    localStorage.setItem('skinnutrientsscanner-accounts', JSON.stringify(accounts));
+  }
+
+  // Account Migration: if there is an old single user, migrate it to accounts map
+  (function migrateLegacyUser() {
+    const legacy = JSON.parse(localStorage.getItem('skinnutrientsscanner-user') || 'null');
+    if (legacy && legacy.email && legacy.password) {
+      saveAccount(legacy);
+    }
+  })();
+
+  // Redirect if already logged in
+  (function checkExistingSession() {
+    try {
+      const local = JSON.parse(localStorage.getItem('skinnutrientsscanner-user') || 'null');
+      const sess = JSON.parse(sessionStorage.getItem('skinnutrientsscanner-user') || 'null');
+      if ((local && local.email) || (sess && sess.email)) {
+        window.location.href = 'index.html';
+      }
+    } catch(e) {
+      console.error(e);
+    }
+  })();
+
+  // Login
+  document.getElementById('login-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const email = document.getElementById('email').value.trim();
+    const pass  = document.getElementById('password').value;
+    const remember = document.getElementById('remember').checked;
+    const err   = document.getElementById('error-msg');
+    const btn   = document.getElementById('login-btn');
+    err.style.display = 'none';
+
+    if (!email || !pass) { 
+      showErr(err, '⚠ Please enter email and password.'); 
+      return; 
+    }
+
+    const accounts = getAccounts();
+    const account = accounts[email.toLowerCase()];
+
+    // Error Handling: Account not found
+    if (!account) {
+      showErr(err, '⚠ Account not found. Please sign up first.');
+      return;
+    }
+
+    // Error Handling: Incorrect password
+    if (account.password !== pass) {
+      showErr(err, '⚠ Incorrect password. Please try again.');
+      return;
+    }
+
+    // Loading State
+    btn.textContent = 'Signing in…'; 
+    btn.disabled = true;
+
+    // Create session user object (containing username, email, phone, token, and login status)
+    const sessionUser = {
+      name: account.name,
+      email: account.email,
+      phone: account.phone || '',
+      token: 'sess_' + Math.random().toString(36).substr(2, 9),
+      loginStatus: true
+    };
+
+    // Store in localStorage if Remember Me is checked, otherwise sessionStorage
+    if (remember) {
+      localStorage.setItem('skinnutrientsscanner-user', JSON.stringify(sessionUser));
+      sessionStorage.removeItem('skinnutrientsscanner-user');
+    } else {
+      sessionStorage.setItem('skinnutrientsscanner-user', JSON.stringify(sessionUser));
+      localStorage.removeItem('skinnutrientsscanner-user');
+    }
+
+    // Clear guest mode status
+    sessionStorage.removeItem('skinnutrientsscanner-guest');
+
+    setTimeout(showSuccess, 1000);
+  });
+
+  // Sign-up
+  document.getElementById('signup-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name  = document.getElementById('su-name').value.trim();
+    const email = document.getElementById('su-email').value.trim();
+    const phone = document.getElementById('su-phone').value.trim();
+    const pass  = document.getElementById('su-password').value;
+    const remember = document.getElementById('su-remember').checked;
+    const err   = document.getElementById('signup-error-msg');
+    const btn   = document.querySelector('#signup-form button[type="submit"]');
+    err.style.display = 'none';
+
+    if (!name || !email.includes('@') || !phone || pass.length < 6) {
+      showErr(err, '⚠ Fill all fields. Password must be at least 6 characters.'); 
+      return;
+    }
+
+    const emailKey = email.toLowerCase();
+    const accounts = getAccounts();
+    if (accounts[emailKey]) {
+      showErr(err, '⚠ An account with this email already exists.');
+      return;
+    }
+
+    // Save newly registered account
+    const newAccount = { name, email, phone, password: pass };
+    saveAccount(newAccount);
+
+    // Create active session user object
+    const sessionUser = {
+      name,
+      email,
+      phone,
+      token: 'sess_' + Math.random().toString(36).substr(2, 9),
+      loginStatus: true
+    };
+
+    // Session persistence
+    if (remember) {
+      localStorage.setItem('skinnutrientsscanner-user', JSON.stringify(sessionUser));
+      sessionStorage.removeItem('skinnutrientsscanner-user');
+    } else {
+      sessionStorage.setItem('skinnutrientsscanner-user', JSON.stringify(sessionUser));
+      localStorage.removeItem('skinnutrientsscanner-user');
+    }
+
+    // Clear guest mode status
+    sessionStorage.removeItem('skinnutrientsscanner-guest');
+
+    btn.textContent = 'Creating account…';
+    btn.disabled = true;
+
+    setTimeout(showSuccess, 800);
+  });
+
+  // Continue as Guest handler
+  document.getElementById('guest-btn').addEventListener('click', () => { 
+    // Explicitly set guest mode
+    sessionStorage.setItem('skinnutrientsscanner-guest', 'true');
+    // Clear any existing user sessions
+    localStorage.removeItem('skinnutrientsscanner-user');
+    sessionStorage.removeItem('skinnutrientsscanner-user');
+    window.location.href = 'index.html'; 
+  });
+
+  function showErr(el, msg) { el.textContent = msg; el.style.display = 'block'; }
+  function showSuccess() {
+    document.getElementById('login-form-wrap').style.display  = 'none';
+    document.getElementById('signup-form-wrap').style.display = 'none';
+    document.getElementById('success-box').style.display      = 'flex';
+    setTimeout(() => { window.location.href = 'index.html'; }, 2200);
+  }
+</script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 700,
+    easing: 'ease-out-cubic',
+    once: true,
+    offset: 80
+  });
+</script>
+<script src="js/back-to-top.js"></script>
+<script src="js/theme-toggle.js"></script>
+</body>
+</html>

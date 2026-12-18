@@ -1,0 +1,769 @@
+/* Dark Mode (Default) */
+:root {
+  --bg-primary: #0d0b1e;
+  --bg-secondary: #1a1040;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+}
+
+/* Light Mode */
+body.light-mode {
+  --background: #f8f6ff;
+  --foreground: #2d1b4e;
+  --card: #ffffff;
+  --card-hover: #faf8ff;
+  --border: #e9d5ff;
+  --muted: #4a3861;
+  --primary: #7c3aed;
+  --primary-light: #e9d5ff;
+  --destructive: #dc2626;
+  --gradient-hero: linear-gradient(135deg, #a855f7, #7c3aed);
+  --gradient-soft: linear-gradient(135deg, #f8f6ff 0%, #ede9fe 100%);
+  --shadow-soft: 0 4px 24px rgba(168, 85, 247, 0.1);
+  --shadow-card: 0 2px 12px rgba(168, 85, 247, 0.08);
+}
+
+/* Light Mode - Header & Navigation */
+body.light-mode .site-header {
+  background: rgba(248, 246, 255, 0.95) !important;
+  border-bottom: 2px solid #e9d5ff !important;
+}
+
+body.light-mode nav.main-nav a {
+  color: #2d1b4e !important;
+  font-weight: 600 !important;
+}
+
+body.light-mode nav.main-nav a:hover,
+body.light-mode nav.main-nav a.active {
+  background: #e9d5ff !important;
+  color: #7c3aed !important;
+}
+
+/* Light Mode - Footer */
+body.light-mode .site-footer {
+  background: #ede9fe !important;
+  color: #2d1b4e !important;
+  border-top: 2px solid #d8b4fe !important;
+}
+
+body.light-mode .site-footer p {
+  color: #4a3861 !important;
+  font-weight: 500 !important;
+}
+
+/* Light Mode - Profile Dropdown */
+body.light-mode .profile-dropdown {
+  background: #ffffff !important;
+  border: 2px solid #e9d5ff !important;
+}
+
+body.light-mode .profile-info-row {
+  border-bottom-color: #e9d5ff !important;
+}
+
+body.light-mode .profile-info-label {
+  color: #7c3aed !important;
+  font-weight: 700 !important;
+}
+
+body.light-mode .profile-info-value {
+  color: #2d1b4e !important;
+  font-weight: 600 !important;
+}
+
+/* Light Mode - Form Inputs */
+body.light-mode input,
+body.light-mode select,
+body.light-mode textarea {
+  background: #ffffff !important;
+  color: #2d1b4e !important;
+  border-color: #e9d5ff !important;
+  font-weight: 500 !important;
+}
+
+body.light-mode input::placeholder,
+body.light-mode select::placeholder,
+body.light-mode textarea::placeholder {
+  color: #a99fc9 !important;
+}
+
+/* Light Mode - Cards */
+body.light-mode .glow-card,
+body.light-mode .glass-card {
+  background: #ffffff !important;
+  border-color: #e9d5ff !important;
+}
+
+/* Light Mode - Buttons */
+body.light-mode .btn-outline {
+  background: #e9d5ff !important;
+  border-color: #d8b4fe !important;
+  color: #2d1b4e !important;
+  font-weight: 600 !important;
+}
+
+body.light-mode .btn-outline:hover {
+  background: #d8b4fe !important;
+  border-color: #c4b5fd !important;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Scroll Progress Bar */
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #7c3aed, #a855f7, #ec4899);
+  width: 0%;
+  z-index: 9998;
+  transition: width 0.1s ease;
+}
+
+/* Dark/Light Mode Toggle */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-left: 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #f1f5f9;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(168, 85, 247, 0.5);
+}
+
+body.light-mode .theme-toggle {
+  background: #e9d5ff !important;
+  border-color: #d8b4fe !important;
+  color: #7c3aed !important;
+}
+
+.toggle-icon {
+  font-size: 0.9rem;
+  width: auto;
+  height: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0;
+  transition: all 0.3s ease;
+  margin: 0;
+  padding: 0;
+}
+
+.toggle-icon.active {
+  background: none;
+  color: inherit;
+  font-weight: 700;
+}
+
+body.light-mode .toggle-icon.active {
+  background: none;
+  color: #7c3aed;
+}
+
+/* Light Mode - Hero Sections */
+body.light-mode .hero,
+body.light-mode .scanner-hero,
+body.light-mode .diseases-hero,
+body.light-mode .causes-hero,
+body.light-mode .remedies-hero,
+body.light-mode .innovation-hero {
+  background: linear-gradient(180deg, #f8f6ff 0%, #ede9fe 100%) !important;
+}
+
+body.light-mode .hero h1,
+body.light-mode .scanner-hero h1,
+body.light-mode .diseases-hero h1,
+body.light-mode .causes-hero h1,
+body.light-mode .remedies-hero h1,
+body.light-mode .innovation-hero h1 {
+  color: #2d1b4e !important;
+}
+
+body.light-mode .hero-sub,
+body.light-mode .scanner-hero p,
+body.light-mode .diseases-hero p,
+body.light-mode .causes-hero p,
+body.light-mode .remedies-hero p {
+  color: #4a3861 !important;
+}
+
+/* Light Mode - Badge */
+body.light-mode .hero-badge,
+body.light-mode .hero-badge-pill {
+  background: #e9d5ff !important;
+  border-color: #d8b4fe !important;
+  color: #7c3aed !important;
+}
+
+/* Light Mode - Pills */
+body.light-mode .hero-pill {
+  background: #f3e8ff !important;
+  border-color: #d8b4fe !important;
+  color: #2d1b4e !important;
+}
+
+/* Light Mode - Sections */
+body.light-mode section {
+  background: var(--background);
+}
+
+/* Light Mode - Disease Cards */
+body.light-mode .disease-card,
+body.light-mode .remedy-card {
+  background: #ffffff !important;
+  border-color: #e9d5ff !important;
+}
+
+body.light-mode .disease-card:hover,
+body.light-mode .remedy-card:hover {
+  border-color: #d8b4fe !important;
+  background: #faf8ff !important;
+}
+
+body.light-mode .disease-name,
+body.light-mode .remedy-name {
+  color: #2d1b4e !important;
+}
+
+body.light-mode .disease-tag,
+body.light-mode .disease-desc {
+  color: #4a3861 !important;
+}
+
+/* Light Mode - Meta Pills */
+body.light-mode .meta-pill {
+  background: #f3e8ff !important;
+  border-color: #d8b4fe !important;
+  color: #7c3aed !important;
+}
+
+/* Light Mode - Severity Badges */
+body.light-mode .severity-mild {
+  background: #d1fae5 !important;
+  color: #059669 !important;
+  border-color: #a7f3d0 !important;
+}
+
+body.light-mode .severity-moderate {
+  background: #fed7aa !important;
+  color: #d97706 !important;
+  border-color: #fbcf8f !important;
+}
+
+body.light-mode .severity-serious {
+  background: #fecaca !important;
+  color: #dc2626 !important;
+  border-color: #fca5a5 !important;
+}
+
+/* Light Mode - Buttons */
+body.light-mode .btn-primary {
+  background: linear-gradient(135deg, #a855f7, #ec4899) !important;
+  color: #fff !important;
+}
+
+body.light-mode .btn-primary:hover {
+  opacity: 0.9;
+}
+
+/* Light Mode - Stat Cards */
+body.light-mode .stat-card {
+  background: #ffffff !important;
+  border-color: #e9d5ff !important;
+}
+
+body.light-mode .stat-num {
+  color: #7c3aed !important;
+}
+
+body.light-mode .stat-label {
+  color: #4a3861 !important;
+}
+
+/* Light Mode - Feature Cards */
+body.light-mode .feature-card {
+  background: #ffffff !important;
+  border-color: #e9d5ff !important;
+}
+
+body.light-mode .feature-card h3 {
+  color: #2d1b4e !important;
+}
+
+body.light-mode .feature-card p {
+  color: #4a3861 !important;
+}
+
+/* Light Mode - Workflow Cards */
+body.light-mode .workflow-card {
+  background: #ffffff !important;
+  border-color: #e9d5ff !important;
+}
+
+body.light-mode .workflow-card h3 {
+  color: #2d1b4e !important;
+}
+
+body.light-mode .workflow-card p {
+  color: #4a3861 !important;
+}
+
+/* Light Mode - Search Input */
+body.light-mode .search-input {
+  background: #ffffff !important;
+  color: #2d1b4e !important;
+  border-color: #e9d5ff !important;
+}
+
+body.light-mode .search-input:focus {
+  border-color: #d8b4fe !important;
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.15);
+}
+
+/* Light Mode - Tabs */
+body.light-mode .cause-tab {
+  background: #ffffff !important;
+  border-color: #e9d5ff !important;
+  color: #2d1b4e !important;
+}
+
+body.light-mode .cause-tab.active {
+  background: #e9d5ff !important;
+  border-color: #d8b4fe !important;
+  color: #7c3aed !important;
+}
+
+/* Light Mode - Disclaimer Box */
+body.light-mode .causes-disclaimer,
+body.light-mode .remedies-disclaimer,
+body.light-mode .lifestyle-disclaimer-box {
+  background: #f0fdf4 !important;
+  border-color: #86efac !important;
+  color: #15803d !important;
+}
+
+/* Light Mode - Upload Card */
+body.light-mode .drop-zone {
+  background: #f3e8ff !important;
+  border-color: #d8b4fe !important;
+}
+
+body.light-mode .drop-zone.dragover {
+  background: #e9d5ff !important;
+  border-color: #c4b5fd !important;
+}
+
+/* Light Mode - Analysis Results */
+body.light-mode .analysis-result-card {
+  background: #ffffff !important;
+  border-color: #e9d5ff !important;
+}
+
+body.light-mode .stm-match-header {
+  color: #2d1b4e !important;
+}
+
+body.light-mode .stm-desc {
+  color: #4a3861 !important;
+}
+
+body.light-mode .stm-info-box {
+  background: #f3e8ff !important;
+}
+
+body.light-mode .stm-info-title {
+  color: #2d1b4e !important;
+}
+
+/* Light Mode - Symptom Checklist */
+body.light-mode .symptom-check-item {
+  color: #2d1b4e !important;
+}
+
+body.light-mode .symptom-check-item input:checked + span {
+  background: #e9d5ff !important;
+}
+
+/* Light Mode - Section Titles */
+body.light-mode .section-title {
+  color: #2d1b4e !important;
+}
+
+body.light-mode .section-subtitle {
+  color: #4a3861 !important;
+}
+
+/* Light Mode - Vision Section */
+body.light-mode .vision-section {
+  background: #f0ebff !important;
+}
+
+body.light-mode .vision-title {
+  color: #2d1b4e !important;
+}
+
+body.light-mode .vision-statement,
+body.light-mode .vision-description {
+  color: #4a3861 !important;
+}
+
+/* Light Mode - CTA Section */
+body.light-mode .cta-section {
+  background: linear-gradient(135deg, #f8f6ff 0.8, #ede9fe 0.8) !important;
+}
+
+body.light-mode .cta-section h2 {
+  color: #2d1b4e !important;
+}
+
+body.light-mode .cta-section p {
+  color: #4a3861 !important;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Scroll Progress Bar */
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #7c3aed, #a855f7, #ec4899);
+  width: 0%;
+  z-index: 9998;
+  transition: width 0.1s ease;
+}
+
+/* Dark/Light Mode Toggle */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-left: 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #f1f5f9;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(168, 85, 247, 0.5);
+}
+
+body.light-mode .theme-toggle {
+  background: rgba(168, 85, 247, 0.1);
+  border-color: rgba(168, 85, 247, 0.3);
+  color: #1a1040;
+}
+
+.toggle-icon {
+  font-size: 0.9rem;
+  width: auto;
+  height: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0;
+  transition: all 0.3s ease;
+  margin: 0;
+  padding: 0;
+}
+
+.toggle-icon.active {
+  background: none;
+  color: inherit;
+  font-weight: 700;
+}
+
+body.light-mode .toggle-icon.active {
+  background: none;
+  color: #1a1040;
+}
+
+/* Light Mode - Hero Sections */
+body.light-mode .hero,
+body.light-mode .scanner-hero,
+body.light-mode .diseases-hero,
+body.light-mode .causes-hero,
+body.light-mode .remedies-hero,
+body.light-mode .innovation-hero {
+  background: linear-gradient(180deg, #f5f3ff 0%, #ede9fe 100%);
+}
+
+body.light-mode .hero h1,
+body.light-mode .scanner-hero h1,
+body.light-mode .diseases-hero h1,
+body.light-mode .causes-hero h1,
+body.light-mode .remedies-hero h1,
+body.light-mode .innovation-hero h1 {
+  color: #1a1040;
+}
+
+body.light-mode .hero-sub,
+body.light-mode .scanner-hero p,
+body.light-mode .diseases-hero p,
+body.light-mode .causes-hero p,
+body.light-mode .remedies-hero p {
+  color: #6b11cb;
+}
+
+/* Light Mode - Badge */
+body.light-mode .hero-badge,
+body.light-mode .hero-badge-pill {
+  background: rgba(168, 85, 247, 0.1);
+  border-color: rgba(168, 85, 247, 0.3);
+  color: #a855f7;
+}
+
+/* Light Mode - Pills */
+body.light-mode .hero-pill {
+  background: rgba(168, 85, 247, 0.08);
+  border-color: rgba(168, 85, 247, 0.2);
+  color: #1a1040;
+}
+
+/* Light Mode - Sections */
+body.light-mode section {
+  background: var(--background);
+}
+
+/* Light Mode - Disease Cards */
+body.light-mode .disease-card,
+body.light-mode .remedy-card {
+  background: #ede9fe;
+  border-color: rgba(168, 85, 247, 0.2);
+}
+
+body.light-mode .disease-card:hover,
+body.light-mode .remedy-card:hover {
+  border-color: rgba(168, 85, 247, 0.4);
+  background: #e0d5ff;
+}
+
+body.light-mode .disease-name,
+body.light-mode .remedy-name {
+  color: #1a1040;
+}
+
+body.light-mode .disease-tag,
+body.light-mode .disease-desc {
+  color: #6b11cb;
+}
+
+/* Light Mode - Meta Pills */
+body.light-mode .meta-pill {
+  background: rgba(168, 85, 247, 0.1);
+  border-color: rgba(168, 85, 247, 0.2);
+  color: #6b11cb;
+}
+
+/* Light Mode - Severity Badges */
+body.light-mode .severity-mild {
+  background: rgba(16, 185, 129, 0.1);
+  color: #059669;
+  border-color: rgba(16, 185, 129, 0.2);
+}
+
+body.light-mode .severity-moderate {
+  background: rgba(251, 146, 60, 0.1);
+  color: #d97706;
+  border-color: rgba(251, 146, 60, 0.2);
+}
+
+body.light-mode .severity-serious {
+  background: rgba(239, 68, 68, 0.1);
+  color: #dc2626;
+  border-color: rgba(239, 68, 68, 0.2);
+}
+
+/* Light Mode - Buttons */
+body.light-mode .btn-primary {
+  background: linear-gradient(135deg, #a855f7, #ec4899);
+  color: #fff;
+}
+
+body.light-mode .btn-primary:hover {
+  opacity: 0.9;
+}
+
+/* Light Mode - Stat Cards */
+body.light-mode .stat-card {
+  background: #ede9fe;
+  border-color: rgba(168, 85, 247, 0.2);
+}
+
+body.light-mode .stat-num {
+  color: #a855f7;
+}
+
+body.light-mode .stat-label {
+  color: #6b11cb;
+}
+
+/* Light Mode - Feature Cards */
+body.light-mode .feature-card {
+  background: #ede9fe;
+  border-color: rgba(168, 85, 247, 0.2);
+}
+
+body.light-mode .feature-card h3 {
+  color: #1a1040;
+}
+
+body.light-mode .feature-card p {
+  color: #6b11cb;
+}
+
+/* Light Mode - Workflow Cards */
+body.light-mode .workflow-card {
+  background: #ede9fe;
+  border-color: rgba(168, 85, 247, 0.2);
+}
+
+body.light-mode .workflow-card h3 {
+  color: #1a1040;
+}
+
+body.light-mode .workflow-card p {
+  color: #6b11cb;
+}
+
+/* Light Mode - Search Input */
+body.light-mode .search-input {
+  background: rgba(255, 255, 255, 0.8);
+  color: #1a1040;
+  border-color: rgba(168, 85, 247, 0.2);
+}
+
+body.light-mode .search-input:focus {
+  border-color: rgba(168, 85, 247, 0.5);
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.15);
+}
+
+/* Light Mode - Tabs */
+body.light-mode .cause-tab {
+  background: #ede9fe;
+  border-color: rgba(168, 85, 247, 0.2);
+  color: #6b11cb;
+}
+
+body.light-mode .cause-tab.active {
+  background: rgba(168, 85, 247, 0.15);
+  border-color: rgba(168, 85, 247, 0.4);
+  color: #1a1040;
+}
+
+/* Light Mode - Disclaimer Box */
+body.light-mode .causes-disclaimer,
+body.light-mode .remedies-disclaimer,
+body.light-mode .lifestyle-disclaimer-box {
+  background: rgba(168, 85, 247, 0.08);
+  border-color: rgba(168, 85, 247, 0.2);
+  color: #6b11cb;
+}
+
+/* Light Mode - Upload Card */
+body.light-mode .drop-zone {
+  background: rgba(168, 85, 247, 0.05);
+  border-color: rgba(168, 85, 247, 0.2);
+}
+
+body.light-mode .drop-zone.dragover {
+  background: rgba(168, 85, 247, 0.1);
+  border-color: rgba(168, 85, 247, 0.4);
+}
+
+/* Light Mode - Analysis Results */
+body.light-mode .analysis-result-card {
+  background: #ede9fe;
+  border-color: rgba(168, 85, 247, 0.2);
+}
+
+body.light-mode .stm-match-header {
+  color: #1a1040;
+}
+
+body.light-mode .stm-desc {
+  color: #6b11cb;
+}
+
+body.light-mode .stm-info-box {
+  background: rgba(168, 85, 247, 0.05);
+}
+
+body.light-mode .stm-info-title {
+  color: #1a1040;
+}
+
+/* Light Mode - Symptom Checklist */
+body.light-mode .symptom-check-item {
+  color: #1a1040;
+}
+
+body.light-mode .symptom-check-item input:checked + span {
+  background: rgba(168, 85, 247, 0.15);
+}
+
+/* Light Mode - Section Titles */
+body.light-mode .section-title {
+  color: #1a1040;
+}
+
+body.light-mode .section-subtitle {
+  color: #6b11cb;
+}
+
+/* Light Mode - Vision Section */
+body.light-mode .vision-section {
+  background: #f0ebff;
+}
+
+body.light-mode .vision-title {
+  color: #1a1040;
+}
+
+body.light-mode .vision-statement,
+body.light-mode .vision-description {
+  color: #6b11cb;
+}
+
+/* Light Mode - CTA Section */
+body.light-mode .cta-section {
+  background: linear-gradient(135deg, rgba(245, 243, 255, 0.8), rgba(237, 233, 254, 0.8));
+}
+
+body.light-mode .cta-section h2 {
+  color: #1a1040;
+}
+
+body.light-mode .cta-section p {
+  color: #6b11cb;
+}

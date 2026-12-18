@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Skin Nutrients Scanner — detect possible nutrient deficiencies from skin symptoms." />
+  <meta name="author" content="Skin Nutrients Scanner" />
+  <title>Skin Nutrients Scanner — Scanner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=5" />
+  <link rel="stylesheet" href="css/layout.css?v=5" />
+  <link rel="stylesheet" href="css/detect.css?v=5" />
+  <link rel="stylesheet" href="css/symptom.css?v=5" />
+  <link rel="stylesheet" href="css/scanner-page.css?v=5" />
+  <link rel="stylesheet" href="css/splash-screen.css?v=5" />
+  <link rel="stylesheet" href="css/theme.css?v=5" />
+  <link rel="stylesheet" href="css/polish.css?v=1" />
+  <link rel="stylesheet" href="css/animations.css?v=1" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+</head>
+<body>
+<div class="scroll-progress-bar"></div>
+<div class="splash-screen" id="splash">
+  <div class="splash-logo">🥗</div>
+  <div class="splash-text">Skin Nutrients Scanner</div>
+  <div class="progress-bar-container">
+    <div class="progress-bar"></div>
+  </div>
+  <div class="bouncing-dots">
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+  </div>
+</div>
+<script src="js/branding.js?v=3"></script>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">🥗</div>
+      Skin Nutrients <span class="accent">Scanner</span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="scanner.html" class="active">Scanner</a>
+      <a href="diseases.html">Nutrient Deficiencies</a>
+      <a href="causes.html">Causes</a>
+      <a href="remedies.html">Natural Remedies</a>
+      <a href="project-details.html">Project Details</a>
+    </nav>
+    <div class="header-right">
+      <a href="scanner.html" class="btn-scan">Start scan →</a>
+      <div class="theme-toggle" title="Toggle dark/light mode">
+        <span class="toggle-icon toggle-icon-dark active">DARK</span>
+        <span class="toggle-icon toggle-icon-light">/</span>
+        <span class="toggle-icon toggle-icon-light">LIGHT</span>
+      </div>
+      <div style="position:relative;">
+        <button class="profile-btn" id="profile-btn" aria-label="Profile">?</button>
+        <div class="profile-dropdown" id="profile-dropdown"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="scanner-hero">
+    <div class="hero-badge">✦ Educational demo — rule-based matching</div>
+    <h1 data-aos="fade-up">Skin <span>Nutrient Deficiency</span> Scanner</h1>
+    <p data-aos="fade-up" data-aos-delay="100">Upload a photo (demo only), select symptoms &amp; lifestyle — get possible nutrient deficiencies.</p>
+  </div>
+
+  <section class="detect-section scanner-page">
+    <div class="container">
+
+      <div class="step-label" data-aos="fade-up">Step 1 — Upload skin photo <span class="optional-badge">Demo UI</span></div>
+      <div class="upload-card glow-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="drop-zone" id="drop-zone">
+          <div class="upload-icon" id="upload-icon">🖼</div>
+          <p id="upload-hint">Drag &amp; drop or click to upload</p>
+          <small>JPG, PNG — preview &amp; scan animation only</small>
+          <img id="preview-img" src="" alt="Preview" style="display:none;" />
+          <div class="scan-overlay" id="scan-overlay">
+            <div class="scan-ring"></div>
+            <p class="scan-status">Analyzing Skin...</p>
+            <div class="scan-line"></div>
+          </div>
+          <input type="file" id="file-input" accept="image/*" style="display:none;" />
+        </div>
+        <div class="upload-actions">
+          <button type="button" class="btn-outline" onclick="document.getElementById('file-input').click()">⬆ Choose image</button>
+          <button type="button" class="btn-outline" id="reset-btn">↺ Remove</button>
+        </div>
+      </div>
+
+      <div class="step-label" style="margin-top:1.5rem;" data-aos="fade-up">Step 2 — Lifestyle inputs</div>
+      <div class="lifestyle-grid glow-card" data-aos="fade-up" data-aos-delay="100">
+        <label>Diet type
+          <select id="lifestyle-diet">
+            <option value="balanced">Balanced / mixed</option>
+            <option value="vegetarian">Vegetarian</option>
+            <option value="non_vegetarian">Non-vegetarian</option>
+            <option value="vegan">Vegan</option>
+            <option value="eggetarian">Eggetarian (veg + eggs)</option>
+            <option value="low_protein">Low protein intake</option>
+          </select>
+        </label>
+        <label>Sleep
+          <select id="lifestyle-sleep">
+            <option value="good">7–8 hours (good)</option>
+            <option value="poor">Less than 6 hours (poor)</option>
+          </select>
+        </label>
+        <label>Water intake
+          <select id="lifestyle-water">
+            <option value="enough">8+ glasses daily (good)</option>
+            <option value="moderate">5–7 glasses daily</option>
+            <option value="low">Less than 4 glasses (low)</option>
+            <option value="dehydrated">Often dehydrated</option>
+            <option value="irregular">Irregular / forgets to drink</option>
+          </select>
+        </label>
+        <label>Stress level
+          <select id="lifestyle-stress">
+            <option value="low">Low</option>
+            <option value="high">High / frequent</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="step-label required-step" style="margin-top:1.5rem;" data-aos="fade-up">
+        Step 3 — Select your symptoms <span class="required-badge">Required</span>
+      </div>
+      <div class="symptom-checklist glow-card" id="symptom-checklist" data-aos="fade-up" data-aos-delay="100"></div>
+      <div id="symptom-required-msg" class="symptom-required-msg" style="display:none;">
+        ⚠ Select at least one symptom to analyse.
+      </div>
+
+      <div class="symptom-actions" style="margin-top:1.25rem;">
+        <button type="button" class="btn-primary" id="run-analysis-btn" disabled>🔍 Analyse Nutrient Deficiencies</button>
+        <button type="button" class="btn-outline" id="clear-symptoms-btn">✕ Clear symptoms</button>
+      </div>
+
+      <div class="analysis-overlay" id="analysis-overlay">
+        <div class="analysis-modal glow-card">
+          <div class="scan-ring"></div>
+          <p>Analysing your symptoms...</p>
+          <div class="analysis-progress"><div class="analysis-progress-fill"></div></div>
+        </div>
+      </div>
+
+      <div id="analysis-results" class="analysis-results"></div>
+
+      <div class="scanner-action-bar">
+        <div class="action-bar-inner">
+          <button type="button" class="bar-btn bar-submit" id="bar-submit-btn">Submit &amp; Analyse</button>
+          <button type="button" class="bar-btn bar-reset" id="bar-reset-btn">Reset All</button>
+        </div>
+      </div>
+
+      <p class="scanner-disclaimer footer-disclaimer">This tool is for educational purposes only and is not a medical diagnosis system.</p>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="year"></span> Skin Nutrients Scanner — Educational tool. Not a substitute for medical advice.</p>
+  <p style="margin-top: 0.5rem; font-size: 0.9rem; color: #94a3b8;">Made with <span style="color: #ef4444;">❤</span> by Subh Laxmi</p>
+</footer>
+
+<script src="js/nutrientScanner.js"></script>
+<script src="js/scannerApp.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 700,
+    easing: 'ease-out-cubic',
+    once: true,
+    offset: 80
+  });
+</script>
+<script src="js/theme-toggle.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 700,
+    easing: 'ease-out-cubic',
+    once: true,
+    offset: 80
+  });
+</script>
+<script src="js/back-to-top.js"></script>
+<script src="js/theme-toggle.js"></script>
+<script src="js/profile.js?v=5"></script>
+</body>
+</html>

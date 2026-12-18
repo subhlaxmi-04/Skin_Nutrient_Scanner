@@ -1,0 +1,147 @@
+/* CAUSES PAGE - LIGHT MODE COMPLETE OVERRIDE */
+body.light-mode {
+  background: #f8f6ff !important;
+  color: #2d1b4e !important;
+}
+
+body.light-mode main {
+  background: #f8f6ff !important;
+}
+
+body.light-mode .causes-hero {
+  background: linear-gradient(180deg, #f8f6ff 0%, #ede9fe 100%) !important;
+}
+
+body.light-mode .causes-hero::before {
+  background: rgba(99, 102, 241, 0.15) !important;
+}
+
+body.light-mode .causes-hero h1 {
+  color: #2d1b4e !important;
+  font-weight: 800 !important;
+}
+
+body.light-mode .causes-hero h1 span {
+  background: linear-gradient(135deg, #a855f7, #7c3aed) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+}
+
+body.light-mode .causes-hero p {
+  color: #4a3861 !important;
+  font-weight: 500 !important;
+}
+
+body.light-mode .hero-badge {
+  background: #e9d5ff !important;
+  border-color: #d8b4fe !important;
+  color: #7c3aed !important;
+}
+
+body.light-mode .search-container {
+  background: transparent !important;
+}
+
+body.light-mode .search-input {
+  background: #ffffff !important;
+  color: #2d1b4e !important;
+  border: 2px solid #e9d5ff !important;
+  font-weight: 500 !important;
+}
+
+body.light-mode .search-input::placeholder {
+  color: #a99fc9 !important;
+}
+
+body.light-mode .search-input:focus {
+  border-color: #d8b4fe !important;
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.1) !important;
+}
+
+body.light-mode .search-icon {
+  color: #7c3aed !important;
+}
+
+body.light-mode .causes-section {
+  background: #f8f6ff !important;
+}
+
+body.light-mode .causes-tabs-container {
+  background: transparent !important;
+}
+
+body.light-mode .cause-tab {
+  background: #ffffff !important;
+  border-color: #e9d5ff !important;
+  color: #2d1b4e !important;
+  font-weight: 600 !important;
+}
+
+body.light-mode .cause-tab.active {
+  background: #e9d5ff !important;
+  border-color: #d8b4fe !important;
+  color: #7c3aed !important;
+  font-weight: 700 !important;
+}
+
+body.light-mode .cause-content-card {
+  background: #ffffff !important;
+  color: #2d1b4e !important;
+  border: 2px solid #e9d5ff !important;
+  box-shadow: 0 2px 8px rgba(168, 85, 247, 0.1) !important;
+}
+
+body.light-mode .cause-content-header h2 {
+  color: #2d1b4e !important;
+  font-weight: 800 !important;
+}
+
+body.light-mode .cause-badge {
+  background: #f3e8ff !important;
+  border-color: #d8b4fe !important;
+  color: #7c3aed !important;
+}
+
+body.light-mode .cause-detail-title {
+  color: #2d1b4e !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+}
+
+body.light-mode .cause-desc {
+  color: #4a3861 !important;
+  line-height: 1.6 !important;
+  font-weight: 500 !important;
+}
+
+body.light-mode .cause-foods {
+  color: #2d1b4e !important;
+}
+
+body.light-mode .cause-foods li {
+  color: #2d1b4e !important;
+  font-weight: 600 !important;
+  background: #f3e8ff !important;
+  border-radius: 6px !important;
+  padding: 6px 10px !important;
+}
+
+body.light-mode .causes-disclaimer {
+  background: #f0fdf4 !important;
+  border-color: #86efac !important;
+  color: #15803d !important;
+  font-weight: 500 !important;
+}
+
+body.light-mode .no-results {
+  color: #4a3861 !important;
+  font-weight: 500 !important;
+}
+
+body.light-mode .container {
+  background: #f8f6ff !important;
+}
+
+

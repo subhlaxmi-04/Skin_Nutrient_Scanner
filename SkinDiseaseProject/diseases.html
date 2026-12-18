@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Skin Nutrients Scanner — common nutrient deficiencies affecting skin." />
+  <meta name="author" content="Skin Nutrients Scanner" />
+  <title>Skin Nutrients Scanner — Nutrient Deficiencies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=5" />
+  <link rel="stylesheet" href="css/layout.css?v=5" />
+  <link rel="stylesheet" href="css/diseases.css?v=5" />
+  <link rel="stylesheet" href="css/splash-screen.css?v=5" />
+  <link rel="stylesheet" href="css/theme.css?v=5" />
+  <link rel="stylesheet" href="css/light-mode-diseases.css?v=5" />
+  <link rel="stylesheet" href="css/polish.css?v=1" />
+  <link rel="stylesheet" href="css/animations.css?v=1" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+</head>
+<body>
+<div class="scroll-progress-bar"></div>
+<div class="splash-screen" id="splash">
+  <div class="splash-logo">🥗</div>
+  <div class="splash-text">Skin Nutrients Scanner</div>
+  <div class="progress-bar-container">
+    <div class="progress-bar"></div>
+  </div>
+  <div class="bouncing-dots">
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+  </div>
+</div>
+<script src="js/branding.js?v=3"></script>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">🥗</div>
+      Skin Nutrients <span class="accent">Scanner</span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="scanner.html">Scanner</a>
+      <a href="diseases.html" class="active">Nutrient Deficiencies</a>
+      <a href="causes.html">Causes</a>
+      <a href="remedies.html">Natural Remedies</a>
+      <a href="project-details.html">Project Details</a>
+    </nav>
+    <div class="header-right">
+      <a href="scanner.html" class="btn-scan">Start scan →</a>
+      <div class="theme-toggle" title="Toggle dark/light mode">
+        <span class="toggle-icon toggle-icon-dark active">DARK</span>
+        <span class="toggle-icon toggle-icon-light">/</span>
+        <span class="toggle-icon toggle-icon-light">LIGHT</span>
+      </div>
+      <div style="position:relative;">
+        <button class="profile-btn" id="profile-btn" aria-label="Profile">?</button>
+        <div class="profile-dropdown" id="profile-dropdown"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <div class="diseases-hero">
+    <div class="hero-badge-pill">🥗 Educational Reference</div>
+    <h1 data-aos="fade-up">Common <span>Nutrient Deficiencies</span> Affecting Skin</h1>
+    <p data-aos="fade-up" data-aos-delay="100">Learn how missing vitamins and minerals can show up on your skin — with simple definitions, symptoms, and foods that help.</p>
+  </div>
+
+  <section class="diseases-section">
+    <div class="container">
+      <div class="diseases-grid">
+
+        <!-- 1. Iron -->
+        <div class="disease-card nutrient-card" data-aos="fade-up">
+          <div class="disease-header">
+            <div class="disease-icon">🩸</div>
+            <div>
+              <h2 class="disease-name">Iron Deficiency</h2>
+              <span class="disease-tag">Very common — especially in teens &amp; women</span>
+            </div>
+          </div>
+          <p class="disease-desc">Iron helps your blood carry oxygen to every cell, including skin. When iron is low, your skin may look pale and tired because less oxygen reaches the surface.</p>
+          <div class="nutrient-section">
+            <h3 class="nutrient-section-title">🩺 Common skin symptoms</h3>
+            <ul class="nutrient-list">
+              <li>Pale or washed-out skin</li>
+              <li>Dark circles under eyes</li>
+              <li>Dry, itchy skin</li>
+              <li>Brittle or spoon-shaped nails</li>
+              <li>Hair thinning or hair loss</li>
+            </ul>
+          </div>
+          <div class="nutrient-section">
+            <h3 class="nutrient-section-title">🥗 Foods to improve it</h3>
+            <ul class="nutrient-list nutrient-foods">
+              <li>Spinach &amp; leafy greens</li>
+              <li>Lentils, beans &amp; chickpeas</li>
+              <li>Red meat &amp; liver (in moderation)</li>
+              <li>Fortified breakfast cereals</li>
+              <li>Pumpkin seeds</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 2. Vitamin A -->
+        <div class="disease-card nutrient-card">
+          <div class="disease-header">
+            <div class="disease-icon">🥕</div>
+            <div>
+              <h2 class="disease-name">Vitamin A Deficiency</h2>
+              <span class="disease-tag">Common — affects skin repair</span>
+            </div>
+          </div>
+          <p class="disease-desc">Vitamin A keeps skin cells healthy and helps them renew properly. Without enough, skin can become very dry, rough, and slow to heal after small cuts.</p>
+          <div class="nutrient-section">
+            <h3 class="nutrient-section-title">🩺 Common skin symptoms</h3>
+            <ul class="nutrient-list">
+              <li>Very dry, flaky skin</li>
+              <li>Rough or bumpy skin texture</li>
+              <li>Slow wound healing</li>
+              <li>Thick or cracked skin patches</li>
+              <li>Dull-looking complexion</li>
+            </ul>
+          </div>
+          <div class="nutrient-section">
+            <h3 class="nutrient-section-title">🥗 Foods to improve it</h3>
+            <ul class="nutrient-list nutrient-foods">
+              <li>Carrots &amp; sweet potatoes</li>
+              <li>Pumpkin &amp; butternut squash</li>
+              <li>Spinach &amp; kale</li>
+              <li>Eggs</li>
+              <li>Mango &amp; papaya</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 3. Vitamin C -->
+        <div class="disease-card nutrient-card">
+          <div class="disease-header">
+            <div class="disease-icon">🍊</div>
+            <div>
+              <h2 class="disease-name">Vitamin C Deficiency</h2>
+              <span class="disease-tag">Moderate — important for collagen</span>
+            </div>
+          </div>
+          <p class="disease-desc">Vitamin C helps build collagen, which keeps skin firm and helps wounds heal. Low levels can make skin bruise easily and heal much slower than normal.</p>
+          <div class="nutrient-section">
+            <h3 class="nutrient-section-title">🩺 Common skin symptoms</h3>
+            <ul class="nutrient-list">
+              <li>Easy bruising on skin</li>
+              <li>Slow-healing cuts or sores</li>
+              <li>Dry, rough skin texture</li>
+              <li>Small red spots on skin</li>
+              <li>Bleeding gums or around nails</li>
+            </ul>
+          </div>
+          <div class="nutrient-section">
+            <h3 class="nutrient-section-title">🥗 Foods to improve it</h3>
+            <ul class="nutrient-list nutrient-foods">
+              <li>Oranges, lemons &amp; citrus fruits</li>
+              <li>Strawberries &amp; kiwi</li>
+              <li>Bell peppers</li>
+              <li>Broccoli &amp; tomatoes</li>
+              <li>Amla (Indian gooseberry)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 4. Vitamin B12 -->
+        <div class="disease-card nutrient-card">
+          <div class="disease-header">
+            <div class="disease-icon">🥛</div>
+            <div>
+              <h2 class="disease-name">Vitamin B12 Deficiency</h2>
+              <span class="disease-tag">Common — watch if vegetarian</span>
+            </div>
+          </div>
+          <p class="disease-desc">Vitamin B12 supports healthy blood and nerves. When levels drop, skin may look pale or slightly yellow, and dark patches can appear on the face or body.</p>
+          <div class="nutrient-section">
+            <h3 class="nutrient-section-title">🩺 Common skin symptoms</h3>
+            <ul class="nutrient-list">
+              <li>Pale or yellowish skin tone</li>
+              <li>Dark or uneven skin patches</li>
+              <li>Sore or cracked corners of mouth</li>
+              <li>Smooth, red tongue</li>
+              <li>Numbness or tingling in hands/feet</li>
+            </ul>
+          </div>
+          <div class="nutrient-section">
+            <h3 class="nutrient-section-title">🥗 Foods to improve it</h3>
+            <ul class="nutrient-list nutrient-foods">
+              <li>Milk, yogurt &amp; cheese</li>
+              <li>Eggs</li>
+              <li>Fish (salmon, tuna, sardines)</li>
+              <li>Chicken &amp; lean meat</li>
+              <li>Fortified plant milks &amp; cereals</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 5. Zinc -->
+        <div class="disease-card nutrient-card">
+          <div class="disease-header">
+            <div class="disease-icon">🥜</div>
+            <div>
+              <h2 class="disease-name">Zinc Deficiency</h2>
+              <span class="disease-tag">Common — key for skin healing</span>
+            </div>
+          </div>
+          <p class="disease-desc">Zinc helps skin heal and reduces irritation. Low zinc is often linked to dry lips, rashes near the mouth, and acne-like bumps that do not clear easily.</p>
+          <div class="nutrient-section">
+            <h3 class="nutrient-section-title">🩺 Common skin symptoms</h3>
+            <ul class="nutrient-list">
+              <li>Dry, cracked skin or lips</li>
+              <li>Rash around mouth or nose</li>
+              <li>Acne-like or pimple-like bumps</li>
+              <li>Slow wound healing</li>
+              <li>Hair loss or thinning</li>
+            </ul>
+          </div>
+          <div class="nutrient-section">
+            <h3 class="nutrient-section-title">🥗 Foods to improve it</h3>
+            <ul class="nutrient-list nutrient-foods">
+              <li>Pumpkin seeds &amp; sunflower seeds</li>
+              <li>Chickpeas, lentils &amp; beans</li>
+              <li>Nuts (cashews, almonds)</li>
+              <li>Shellfish &amp; lean meat</li>
+              <li>Whole grains &amp; oats</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 6. Protein -->
+        <div class="disease-card nutrient-card">
+          <div class="disease-header">
+            <div class="disease-icon">🥚</div>
+            <div>
+              <h2 class="disease-name">Protein Deficiency</h2>
+              <span class="disease-tag">Common — builds skin &amp; hair</span>
+            </div>
+          </div>
+          <p class="disease-desc">Protein builds skin, hair, and nails. Low protein can make skin thin, puffy, and slow to heal after cuts or scratches.</p>
+          <div class="nutrient-section">
+            <h3 class="nutrient-section-title">🩺 Common skin symptoms</h3>
+            <ul class="nutrient-list">
+              <li>Thin or fragile skin</li>
+              <li>Puffy face or swollen areas</li>
+              <li>Slow wound healing</li>
+              <li>Dry, flaky skin</li>
+              <li>Hair loss or brittle hair</li>
+            </ul>
+          </div>
+          <div class="nutrient-section">
+            <h3 class="nutrient-section-title">🥗 Foods to improve it</h3>
+            <ul class="nutrient-list nutrient-foods">
+              <li>Eggs &amp; milk</li>
+              <li>Lentils, beans &amp; chickpeas</li>
+              <li>Paneer, tofu &amp; soy</li>
+              <li>Chicken, fish &amp; lean meat</li>
+              <li>Nuts &amp; peanut butter</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 7. Iodine -->
+        <div class="disease-card nutrient-card">
+          <div class="disease-header">
+            <div class="disease-icon">🧂</div>
+            <div>
+              <h2 class="disease-name">Iodine Deficiency</h2>
+              <span class="disease-tag">Moderate — affects thyroid &amp; skin</span>
+            </div>
+          </div>
+          <p class="disease-desc">Iodine supports thyroid health, which affects skin moisture. Low iodine can cause very dry, rough, or cool-feeling skin.</p>
+          <div class="nutrient-section">
+            <h3 class="nutrient-section-title">🩺 Common skin symptoms</h3>
+            <ul class="nutrient-list">
+              <li>Very dry, rough skin</li>
+              <li>Cool or pale skin</li>
+              <li>Puffy face or eyelids</li>
+              <li>Hair thinning or coarse hair</li>
+              <li>Slow skin healing</li>
+            </ul>
+          </div>
+          <div class="nutrient-section">
+            <h3 class="nutrient-section-title">🥗 Foods to improve it</h3>
+            <ul class="nutrient-list nutrient-foods">
+              <li>Iodized salt</li>
+              <li>Fish &amp; seafood</li>
+              <li>Milk, yogurt &amp; cheese</li>
+              <li>Eggs</li>
+              <li>Seaweed (in moderation)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 8. Magnesium -->
+        <div class="disease-card nutrient-card">
+          <div class="disease-header">
+            <div class="disease-icon">🌿</div>
+            <div>
+              <h2 class="disease-name">Magnesium Deficiency</h2>
+              <span class="disease-tag">Common — calms irritated skin</span>
+            </div>
+          </div>
+          <p class="disease-desc">Magnesium helps skin stay calm and hydrated. Low levels may cause dry skin, redness, and more sensitivity or irritation.</p>
+          <div class="nutrient-section">
+            <h3 class="nutrient-section-title">🩺 Common skin symptoms</h3>
+            <ul class="nutrient-list">
+              <li>Dry, tight-feeling skin</li>
+              <li>Redness or irritation</li>
+              <li>Itchy skin without clear rash</li>
+              <li>Dark circles under eyes</li>
+              <li>Muscle cramps with dull skin</li>
+            </ul>
+          </div>
+          <div class="nutrient-section">
+            <h3 class="nutrient-section-title">🥗 Foods to improve it</h3>
+            <ul class="nutrient-list nutrient-foods">
+              <li>Spinach &amp; leafy greens</li>
+              <li>Almonds, cashews &amp; peanuts</li>
+              <li>Bananas &amp; avocados</li>
+              <li>Whole grains &amp; brown rice</li>
+              <li>Dark chocolate (small amounts)</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="diseases-cta">
+    <p>Not sure which nutrient you might be low on?</p>
+    <a href="scanner.html" class="btn-primary" style="display:inline-flex;align-items:center;gap:0.5rem;">⬆ Try the Nutrient Scanner</a>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="year"></span> Skin Nutrients Scanner — Educational tool. Not a substitute for medical advice.</p>
+  <p style="margin-top: 0.5rem; font-size: 0.9rem; color: #94a3b8;">Made with <span style="color: #ef4444;">❤</span> by Subh Laxmi</p>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 700,
+    easing: 'ease-out-cubic',
+    once: true,
+    offset: 80
+  });
+</script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 700,
+    easing: 'ease-out-cubic',
+    once: true,
+    offset: 80
+  });
+</script>
+<script src="js/back-to-top.js"></script>
+<script src="js/theme-toggle.js"></script>
+<script src="js/profile.js?v=5"></script>
+</body>
+</html>

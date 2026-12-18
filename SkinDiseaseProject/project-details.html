@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Meet The Innovation - SkinDetectX AI: Revolutionizing Skin Disease Detection" />
+  <meta name="author" content="SkinDetectX Team" />
+  <title>Project Details — SkinDetectX AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=5" />
+  <link rel="stylesheet" href="css/layout.css?v=5" />
+  <link rel="stylesheet" href="css/project-details.css?v=5" />
+  <link rel="stylesheet" href="css/splash-screen.css?v=5" />
+  <link rel="stylesheet" href="css/theme.css?v=5" />
+  <link rel="stylesheet" href="css/polish.css?v=1" />
+  <link rel="stylesheet" href="css/animations.css?v=1" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+</head>
+<body>
+
+<div class="scroll-progress-bar"></div>
+<div class="splash-screen" id="splash">
+  <div class="splash-logo">🥗</div>
+  <div class="splash-text">Skin Nutrients Scanner</div>
+  <div class="progress-bar-container">
+    <div class="progress-bar"></div>
+  </div>
+  <div class="bouncing-dots">
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+  </div>
+</div>
+<script src="js/branding.js?v=3"></script>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">🥗</div>
+      Skin Nutrients <span class="accent">Scanner</span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="scanner.html">Scanner</a>
+      <a href="diseases.html">Nutrient Deficiencies</a>
+      <a href="causes.html">Causes</a>
+      <a href="remedies.html">Natural Remedies</a>
+      <a href="project-details.html" class="active">Project Details</a>
+    </nav>
+    <div class="header-right">
+      <a href="scanner.html" class="btn-scan">Start scan →</a>
+      <div class="theme-toggle" title="Toggle dark/light mode">
+        <span class="toggle-icon toggle-icon-dark active">DARK</span>
+        <span class="toggle-icon toggle-icon-light">/</span>
+        <span class="toggle-icon toggle-icon-light">LIGHT</span>
+      </div>
+      <div style="position:relative;">
+        <button class="profile-btn" id="profile-btn" aria-label="Profile">?</button>
+        <div class="profile-dropdown" id="profile-dropdown"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO SECTION -->
+  <section class="innovation-hero">
+    <div class="hero-background">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+    
+    <div class="hero-content">
+      <div class="hero-badge">✨ Revolutionizing Healthcare</div>
+      <h1 class="hero-title">
+        Revolutionizing <span class="gradient-text">Skin Disease Detection</span> with AI
+      </h1>
+      <p class="hero-subtitle">
+        Empowering healthcare accessibility through intelligent AI innovation. 
+        Detect skin conditions instantly with cutting-edge technology.
+      </p>
+      
+      <div class="hero-buttons">
+        <button class="btn-primary glow-btn" onclick="document.getElementById('features').scrollIntoView({behavior: 'smooth'})">
+          Explore Project
+        </button>
+        <button class="btn-outline glow-btn-outline" onclick="document.getElementById('features').scrollIntoView({behavior: 'smooth'})">
+          Learn More
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANIMATED STATS SECTION -->
+  <section class="stats-section">
+    <div class="container">
+      <h2 class="section-title">Project Metrics</h2>
+      <div class="stats-grid">
+        <div class="stat-card glow-card">
+          <div class="stat-icon">🎯</div>
+          <div class="stat-counter" data-target="95">0</div>
+          <div class="stat-label">% Accuracy</div>
+          <div class="stat-glow"></div>
+        </div>
+        <div class="stat-card glow-card">
+          <div class="stat-icon">🤖</div>
+          <div class="stat-counter" data-target="100">0</div>
+          <div class="stat-label">AI Powered</div>
+          <div class="stat-glow"></div>
+        </div>
+        <div class="stat-card glow-card">
+          <div class="stat-icon">🔬</div>
+          <div class="stat-counter" data-target="15">0</div>
+          <div class="stat-label">Skin Diseases</div>
+          <div class="stat-glow"></div>
+        </div>
+        <div class="stat-card glow-card">
+          <div class="stat-icon">⚡</div>
+          <div class="stat-counter" data-target="2">0</div>
+          <div class="stat-label">Seconds Detection</div>
+          <div class="stat-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS SECTION -->
+  <section class="how-it-works">
+    <div class="container">
+      <h2 class="section-title">How It Works</h2>
+      <div class="workflow-grid">
+        <div class="workflow-card">
+          <div class="workflow-icon">📸</div>
+          <h3>Upload Image</h3>
+          <p>Capture or upload a clear photo of the affected skin area</p>
+        </div>
+        <div class="workflow-arrow">→</div>
+        <div class="workflow-card">
+          <div class="workflow-icon">🧠</div>
+          <h3>AI Analysis</h3>
+          <p>Advanced AI analyzes the image and symptoms instantly</p>
+        </div>
+        <div class="workflow-arrow">→</div>
+        <div class="workflow-card">
+          <div class="workflow-icon">✅</div>
+          <h3>Instant Detection</h3>
+          <p>Get accurate disease identification in seconds</p>
+        </div>
+        <div class="workflow-arrow">→</div>
+        <div class="workflow-card">
+          <div class="workflow-icon">💡</div>
+          <h3>Smart Suggestions</h3>
+          <p>Receive personalized remedies and health recommendations</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section class="features-section" id="features">
+    <div class="container">
+      <h2 class="section-title">Premium Features</h2>
+      <div class="features-grid">
+        <div class="feature-card glass-card">
+          <div class="feature-icon">🤖</div>
+          <h3>Smart AI Detection</h3>
+          <p>Advanced machine learning algorithms for accurate skin disease identification</p>
+          <div class="feature-glow"></div>
+        </div>
+        <div class="feature-card glass-card">
+          <div class="feature-icon">🔐</div>
+          <h3>Secure Authentication</h3>
+          <p>Your data is protected with enterprise-grade security measures</p>
+          <div class="feature-glow"></div>
+        </div>
+        <div class="feature-card glass-card">
+          <div class="feature-icon">📚</div>
+          <h3>Disease Information</h3>
+          <p>Comprehensive medical information for 15+ skin conditions</p>
+          <div class="feature-glow"></div>
+        </div>
+        <div class="feature-card glass-card">
+          <div class="feature-icon">📱</div>
+          <h3>Responsive Design</h3>
+          <p>Seamless experience across all devices and screen sizes</p>
+          <div class="feature-glow"></div>
+        </div>
+        <div class="feature-card glass-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Fast Performance</h3>
+          <p>Lightning-fast detection and analysis in real-time</p>
+          <div class="feature-glow"></div>
+        </div>
+        <div class="feature-card glass-card">
+          <div class="feature-icon">😊</div>
+          <h3>User Friendly</h3>
+          <p>Intuitive interface designed for everyone to use easily</p>
+          <div class="feature-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- VISION SECTION -->
+  <section class="vision-section">
+    <div class="vision-content">
+      <h2 class="vision-title">Our Vision</h2>
+      <p class="vision-statement">
+        Empowering healthcare accessibility through AI innovation
+      </p>
+      <p class="vision-description">
+        We believe that advanced technology should be accessible to everyone. 
+        Our mission is to democratize healthcare by providing intelligent, 
+        accurate, and affordable skin disease detection for all.
+      </p>
+    </div>
+  </section>
+
+  <!-- FINAL CTA SECTION -->
+  <section class="cta-section">
+    <div class="cta-content">
+      <h2>Experience the Future of AI Healthcare</h2>
+      <p>Start your journey towards better skin health today</p>
+      <a href="scanner.html" class="btn-primary glow-btn cta-btn">Start Exploring</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="year"></span> Skin Nutrients Scanner — Educational tool for students. Not a substitute for medical advice.</p>
+  <p style="margin-top: 0.5rem; font-size: 0.9rem; color: #94a3b8;">Made with <span style="color: #ef4444;">❤</span> by Subh Laxmi</p>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Animate counters
+function animateCounters() {
+  const counters = document.querySelectorAll('.stat-counter');
+  counters.forEach(counter => {
+    const target = parseInt(counter.getAttribute('data-target'));
+    let current = 0;
+    const increment = target / 50;
+    
+    const timer = setInterval(() => {
+      current += increment;
+      if (current >= target) {
+        counter.textContent = target;
+        clearInterval(timer);
+      } else {
+        counter.textContent = Math.floor(current);
+      }
+    }, 30);
+  });
+}
+
+// Trigger animation when section is visible
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting && !entry.target.classList.contains('animated')) {
+      entry.target.classList.add('animated');
+      animateCounters();
+    }
+  });
+});
+
+const statsSection = document.querySelector('.stats-section');
+if (statsSection) observer.observe(statsSection);
+</script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 700,
+    easing: 'ease-out-cubic',
+    once: true,
+    offset: 80
+  });
+</script>
+<script src="js/back-to-top.js"></script>
+<script src="js/theme-toggle.js"></script>
+<script src="js/profile.js?v=5"></script>
+</body>
+</html>

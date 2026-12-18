@@ -1,0 +1,286 @@
+/* ── Professional Polish & Micro-interactions ── */
+
+/* ── Smooth Scrolling ── */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ── Back to Top Button ── */
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #a855f7, #ec4899);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  box-shadow: 0 8px 24px rgba(168, 85, 247, 0.3);
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  z-index: 999;
+}
+
+.back-to-top:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 32px rgba(168, 85, 247, 0.5);
+}
+
+.back-to-top.show {
+  display: flex;
+  animation: slideUp 0.4s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── Button Micro-interactions ── */
+button, .btn-primary, .btn-outline, .btn-scan, a.btn-primary {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  transform: translateZ(0);
+}
+
+button:hover, .btn-primary:hover, .btn-outline:hover, .btn-scan:hover, a.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+button:active, .btn-primary:active, .btn-outline:active, .btn-scan:active {
+  transform: translateY(0);
+}
+
+/* ── Button Ripple Effect ── */
+button::before, .btn-primary::before, .btn-outline::before, .btn-scan::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+button:active::before, .btn-primary:active::before, .btn-outline:active::before, .btn-scan:active::before {
+  animation: ripple 0.6s ease-out;
+}
+
+@keyframes ripple {
+  to {
+    width: 300px;
+    height: 300px;
+    opacity: 0;
+  }
+}
+
+/* ── Card Micro-interactions ── */
+.disease-card, .remedy-card, .cause-content-card, .feature-card, .stat-card, .glow-card {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.disease-card:hover, .remedy-card:hover, .cause-content-card:hover, .feature-card:hover, .stat-card:hover, .glow-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 48px rgba(168, 85, 247, 0.2);
+}
+
+/* ── Enhanced Shadows (Depth) ── */
+.disease-card, .remedy-card, .cause-content-card {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.disease-card:hover, .remedy-card:hover, .cause-content-card:hover {
+  box-shadow: 0 16px 48px rgba(168, 85, 247, 0.15);
+}
+
+/* ── Gradient Overlays ── */
+.diseases-hero::after, .causes-hero::after, .remedies-hero::after, .hero::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(0,0,0,0.05));
+  pointer-events: none;
+}
+
+/* ── Typography Hierarchy & Spacing ── */
+h1 {
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  font-weight: 800;
+  word-spacing: 0.1em;
+}
+
+h2 {
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+h3 {
+  letter-spacing: -0.005em;
+  line-height: 1.4;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+p {
+  line-height: 1.7;
+  letter-spacing: 0.3px;
+  word-spacing: 0.05em;
+}
+
+/* ── Improved Section Spacing ── */
+section {
+  padding: 4rem 1.5rem;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 2.5rem 1rem;
+  }
+}
+
+/* ── Consistent Rounded Corners ── */
+.disease-card, .remedy-card, .cause-content-card, .feature-card, .stat-card, input, button, .glow-card, .glass-card {
+  border-radius: 12px;
+}
+
+/* ── Smooth Transitions on Theme Switch ── */
+body, body * {
+  transition: background-color 0.4s ease, color 0.4s ease, border-color 0.4s ease;
+}
+
+body.light-mode .back-to-top {
+  background: linear-gradient(135deg, #7c3aed, #a855f7);
+  box-shadow: 0 8px 24px rgba(168, 85, 247, 0.2);
+}
+
+body.light-mode .back-to-top:hover {
+  box-shadow: 0 12px 32px rgba(168, 85, 247, 0.3);
+}
+
+/* ── Focus States for Accessibility ── */
+button:focus, input:focus, select:focus, textarea:focus, a:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.2);
+}
+
+body.light-mode button:focus, body.light-mode input:focus, body.light-mode select:focus, body.light-mode textarea:focus {
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.15);
+}
+
+/* ── Hover Glow Effect on Cards ── */
+@keyframes softGlow {
+  0%, 100% {
+    box-shadow: 0 4px 12px rgba(168, 85, 247, 0.1);
+  }
+  50% {
+    box-shadow: 0 4px 20px rgba(168, 85, 247, 0.2);
+  }
+}
+
+.disease-card:hover, .remedy-card:hover {
+  animation: none;
+}
+
+/* ── Input Focus Glow ── */
+input:focus, select:focus, textarea:focus {
+  border-color: #a855f7;
+  box-shadow: 0 0 0 4px rgba(168, 85, 247, 0.1);
+}
+
+/* ── Disabled State ── */
+button:disabled, input:disabled, select:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ── Link Underline Animation ── */
+a:not(.btn-primary):not(.btn-outline):not(.btn-scan):not([class*="btn"]) {
+  position: relative;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:not(.btn-primary):not(.btn-outline):not(.btn-scan):not([class*="btn"])::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #a855f7;
+  transition: width 0.3s ease;
+}
+
+a:not(.btn-primary):not(.btn-outline):not(.btn-scan):not([class*="btn"]):hover::after {
+  width: 100%;
+}
+
+/* ── Improved Container Max-width ── */
+.container, .diseases-grid, .remedies-grid {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ── Better Grid Gaps ── */
+.diseases-grid, .remedies-grid {
+  gap: 2rem;
+}
+
+/* ── Icon Hover Effects ── */
+[class*="icon"], .disease-icon, .remedy-emoji-badge {
+  transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94), filter 0.3s ease;
+}
+
+.disease-card:hover [class*="icon"], .disease-card:hover .disease-icon, .remedy-card:hover .remedy-emoji-badge {
+  transform: scale(1.1) rotate(5deg);
+  filter: drop-shadow(0 4px 8px rgba(168, 85, 247, 0.2));
+}
+
+/* ── Consistent Whitespace ── */
+.disease-card, .remedy-card, .cause-content-card {
+  padding: 2rem;
+}
+
+@media (max-width: 600px) {
+  .disease-card, .remedy-card, .cause-content-card {
+    padding: 1.5rem;
+  }
+}
+
+/* ── Badge Styling ── */
+.disease-tag, .hero-badge-pill, .meta-pill {
+  display: inline-block;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.disease-tag:hover, .hero-badge-pill:hover, .meta-pill:hover {
+  transform: scale(1.05);
+}

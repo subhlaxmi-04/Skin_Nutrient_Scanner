@@ -1,0 +1,506 @@
+/* ── ADVANCED ANIMATIONS & EFFECTS ── */
+
+/* ── Floating Animations ── */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-30px) rotate(2deg); }
+}
+
+@keyframes floatReverse {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(20px); }
+}
+
+/* ── Pulse & Glow Effects ── */
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.05); }
+}
+
+@keyframes glow {
+  0%, 100% { 
+    box-shadow: 0 0 10px rgba(168, 85, 247, 0.3), 
+                0 0 20px rgba(168, 85, 247, 0.15); 
+  }
+  50% { 
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.6), 
+                0 0 40px rgba(168, 85, 247, 0.3); 
+  }
+}
+
+@keyframes softGlowGreen {
+  0%, 100% { 
+    box-shadow: 0 0 10px rgba(16, 185, 129, 0.3), 
+                0 0 20px rgba(16, 185, 129, 0.15); 
+  }
+  50% { 
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.6), 
+                0 0 40px rgba(16, 185, 129, 0.3); 
+  }
+}
+
+/* ── Shimmer Effect ── */
+@keyframes shimmer {
+  0% { background-position: -1000px 0; }
+  100% { background-position: 1000px 0; }
+}
+
+@keyframes shimmerText {
+  0% { background-position: -1000px 0; }
+  100% { background-position: 1000px 0; }
+}
+
+/* ── Rotate & Spin ── */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes spinReverse {
+  0% { transform: rotate(360deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes rotateBounce {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(3deg); }
+  75% { transform: rotate(-3deg); }
+}
+
+/* ── Bounce Animations ── */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes bounceDelay {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes rubberBounce {
+  0% { transform: scaleY(0.75); }
+  50% { transform: scaleY(1.25); }
+  100% { transform: scaleY(1); }
+}
+
+/* ── Slide Animations ── */
+@keyframes slideInLeft {
+  from { 
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to { 
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from { 
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to { 
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInUp {
+  from { 
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to { 
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInDown {
+  from { 
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  to { 
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── Flip & Rotate ── */
+@keyframes flipIn {
+  0% { 
+    opacity: 0;
+    transform: perspective(400px) rotateY(90deg);
+  }
+  100% { 
+    opacity: 1;
+    transform: perspective(400px) rotateY(0deg);
+  }
+}
+
+@keyframes flipCard {
+  0%, 100% { transform: rotateY(0deg); }
+  50% { transform: rotateY(10deg); }
+}
+
+/* ── Zoom Effects ── */
+@keyframes zoomIn {
+  from { 
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to { 
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes zoomOut {
+  from { 
+    opacity: 1;
+    transform: scale(1);
+  }
+  to { 
+    opacity: 0;
+    transform: scale(0.8);
+  }
+}
+
+@keyframes zoomPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+/* ── Text Effects ── */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes typewriter {
+  0% { width: 0; }
+  100% { width: 100%; }
+}
+
+@keyframes blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+@keyframes textWave {
+  0%, 100% { transform: translateY(0px); }
+  25% { transform: translateY(-10px); }
+  75% { transform: translateY(10px); }
+}
+
+/* ── Border Animations ── */
+@keyframes borderFlow {
+  0% { 
+    border-image-source: linear-gradient(90deg, #a855f7, #7c3aed, #a855f7);
+    border-image-slice: 1;
+  }
+  100% { 
+    border-image-source: linear-gradient(90deg, #ec4899, #a855f7, #ec4899);
+    border-image-slice: 1;
+  }
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ── Wave Effect ── */
+@keyframes wave {
+  0%, 100% { transform: translateY(0); }
+  25% { transform: translateY(-10px); }
+  75% { transform: translateY(10px); }
+}
+
+@keyframes waveHorizontal {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+/* ── Particle Effect ── */
+@keyframes particleFloat {
+  0%, 100% { 
+    opacity: 0;
+    transform: translateY(50px) scale(0);
+  }
+  10% { 
+    opacity: 1;
+  }
+  90% { 
+    opacity: 1;
+  }
+  100% { 
+    opacity: 0;
+    transform: translateY(-100px) scale(1);
+  }
+}
+
+/* ── Applying Animations to Elements ── */
+
+/* Hero Badge Animation */
+.hero-badge-pill, .hero-badge {
+  animation: slideInDown 0.8s ease-out;
+}
+
+/* Disease Cards Float */
+.disease-card {
+  animation: slideInUp 0.6s ease-out backwards;
+}
+
+.disease-card:nth-child(1) { animation-delay: 0.1s; }
+.disease-card:nth-child(2) { animation-delay: 0.2s; }
+.disease-card:nth-child(3) { animation-delay: 0.3s; }
+.disease-card:nth-child(4) { animation-delay: 0.4s; }
+.disease-card:nth-child(5) { animation-delay: 0.5s; }
+.disease-card:nth-child(6) { animation-delay: 0.6s; }
+.disease-card:nth-child(7) { animation-delay: 0.7s; }
+.disease-card:nth-child(8) { animation-delay: 0.8s; }
+
+.disease-card:hover {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Remedy Cards Float */
+.remedy-card {
+  animation: slideInUp 0.6s ease-out backwards;
+}
+
+.remedy-card:nth-child(1) { animation-delay: 0.1s; }
+.remedy-card:nth-child(2) { animation-delay: 0.2s; }
+.remedy-card:nth-child(3) { animation-delay: 0.3s; }
+.remedy-card:nth-child(4) { animation-delay: 0.4s; }
+.remedy-card:nth-child(5) { animation-delay: 0.5s; }
+.remedy-card:nth-child(6) { animation-delay: 0.6s; }
+
+.remedy-card:hover {
+  animation: glow 2s ease-in-out infinite, float 3s ease-in-out infinite;
+}
+
+/* Cause Tabs */
+.cause-tab {
+  animation: slideInLeft 0.5s ease-out backwards;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.cause-tab:hover {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.cause-tab.active {
+  animation: zoomIn 0.4s ease-out;
+}
+
+/* Disease Icon Animation */
+.disease-icon, .remedy-emoji-badge {
+  animation: rotateBounce 2s ease-in-out infinite;
+}
+
+.disease-card:hover .disease-icon,
+.remedy-card:hover .remedy-emoji-badge {
+  animation: spinReverse 0.8s ease-out infinite;
+}
+
+/* Hero Title Animation */
+.diseases-hero h1, .causes-hero h1, .remedies-hero h1, .hero h1 {
+  animation: slideInDown 0.8s ease-out, textWave 3s ease-in-out infinite;
+}
+
+.diseases-hero h1 span, .causes-hero h1 span, .remedies-hero h1 span {
+  animation: shimmerText 3s linear infinite;
+  background: linear-gradient(90deg, #7c3aed, #a855f7, #ec4899, #7c3aed);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Back to Top Button Animation */
+.back-to-top {
+  animation: float 2s ease-in-out infinite;
+}
+
+.back-to-top:hover {
+  animation: floatSlow 1.5s ease-in-out infinite;
+}
+
+.back-to-top.show {
+  animation: slideUp 0.4s ease-out;
+}
+
+/* Search Input Focus Animation */
+.search-input:focus {
+  animation: pulse 1s ease-in-out;
+}
+
+/* Stat Card Animation */
+.stat-card {
+  animation: slideInUp 0.6s ease-out backwards;
+}
+
+.stat-card:nth-child(1) { animation-delay: 0.1s; }
+.stat-card:nth-child(2) { animation-delay: 0.2s; }
+.stat-card:nth-child(3) { animation-delay: 0.3s; }
+.stat-card:nth-child(4) { animation-delay: 0.4s; }
+
+.stat-num {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* Feature Card Animation */
+.feature-card {
+  animation: slideInUp 0.6s ease-out backwards;
+  transition: all 0.3s ease;
+}
+
+.feature-card:nth-child(1) { animation-delay: 0.1s; }
+.feature-card:nth-child(2) { animation-delay: 0.2s; }
+.feature-card:nth-child(3) { animation-delay: 0.3s; }
+.feature-card:nth-child(4) { animation-delay: 0.4s; }
+
+.feature-card:hover {
+  animation: floatReverse 2s ease-in-out infinite;
+}
+
+/* Button Animations */
+.btn-primary:hover {
+  animation: pulse 0.6s ease-in-out;
+}
+
+/* Profile Dropdown Animation */
+.profile-dropdown {
+  animation: slideInDown 0.4s ease-out;
+}
+
+/* Workflow Card Animation */
+.workflow-card {
+  animation: slideInUp 0.6s ease-out backwards;
+}
+
+.workflow-card:nth-child(1) { animation-delay: 0.1s; }
+.workflow-card:nth-child(2) { animation-delay: 0.2s; }
+.workflow-card:nth-child(3) { animation-delay: 0.3s; }
+.workflow-card:nth-child(4) { animation-delay: 0.4s; }
+
+.workflow-card:hover {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Section Title Animation */
+.section-title {
+  animation: slideInLeft 0.6s ease-out;
+}
+
+.section-subtitle {
+  animation: slideInRight 0.6s ease-out;
+}
+
+/* Badge Animation */
+.hero-badge-pill {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* Light Mode Glow */
+body.light-mode .remedy-card:hover {
+  animation: softGlowGreen 2s ease-in-out infinite, float 3s ease-in-out infinite;
+}
+
+/* Page Transition Animation */
+@keyframes pageTransition {
+  0% { 
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% { 
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body {
+  animation: pageTransition 0.5s ease-out;
+}
+
+/* Delayed Cascading Animation */
+.disease-name {
+  animation: slideInLeft 0.4s ease-out backwards;
+  animation-delay: 0.2s;
+}
+
+.disease-desc {
+  animation: slideInLeft 0.4s ease-out backwards;
+  animation-delay: 0.3s;
+}
+
+.nutrient-section {
+  animation: slideInUp 0.4s ease-out backwards;
+  animation-delay: 0.4s;
+}
+
+/* Smooth Scale on Hover */
+.disease-icon:hover,
+.remedy-emoji-badge:hover {
+  animation: zoomPulse 0.6s ease-in-out;
+}
+
+/* Header Navigation Link Hover */
+nav.main-nav a {
+  position: relative;
+  overflow: hidden;
+}
+
+nav.main-nav a::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  animation: none;
+}
+
+nav.main-nav a:hover::before {
+  animation: shimmer 0.6s linear infinite;
+  left: 100%;
+}
+
+/* Loading Skeleton Animation */
+@keyframes skeleton {
+  0%, 100% { background-color: rgba(168, 85, 247, 0.1); }
+  50% { background-color: rgba(168, 85, 247, 0.2); }
+}
+
+.skeleton {
+  animation: skeleton 1.5s ease-in-out infinite;
+}
+
+/* Tooltip Animation */
+@keyframes tooltipFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8) translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+[data-tooltip]:hover::after {
+  animation: tooltipFadeIn 0.3s ease-out;
+}

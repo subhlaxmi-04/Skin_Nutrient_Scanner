@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Skin Nutrients Scanner" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <title>Skin Nutrients Scanner — Natural Remedies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=5" />
+  <link rel="stylesheet" href="css/layout.css?v=5" />
+  <link rel="stylesheet" href="css/remedies.css?v=5" />
+  <link rel="stylesheet" href="css/splash-screen.css?v=5" />
+  <link rel="stylesheet" href="css/theme.css?v=5" />
+  <link rel="stylesheet" href="css/light-mode-remedies.css?v=5" />
+  <link rel="stylesheet" href="css/polish.css?v=1" />
+  <link rel="stylesheet" href="css/animations.css?v=1" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+</head>
+<body>
+
+<div class="scroll-progress-bar"></div>
+<div class="splash-screen" id="splash">
+  <div class="splash-logo">🥗</div>
+  <div class="splash-text">Skin Nutrients Scanner</div>
+  <div class="progress-bar-container">
+    <div class="progress-bar"></div>
+  </div>
+  <div class="bouncing-dots">
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">🥗</div>
+      Skin Nutrients <span class="accent">Scanner</span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="scanner.html">Scanner</a>
+      <a href="diseases.html">Nutrient Deficiencies</a>
+      <a href="causes.html">Causes</a>
+      <a href="remedies.html" class="active">Natural Remedies</a>
+      <a href="project-details.html">Project Details</a>
+    </nav>
+    <div class="header-right">
+      <a href="scanner.html" class="btn-scan">Start scan →</a>
+      <div class="theme-toggle" title="Toggle dark/light mode">
+        <span class="toggle-icon toggle-icon-dark active">DARK</span>
+        <span class="toggle-icon toggle-icon-light">/</span>
+        <span class="toggle-icon toggle-icon-light">LIGHT</span>
+      </div>
+      <div style="position:relative;">
+        <button class="profile-btn" id="profile-btn" aria-label="Profile">?</button>
+        <div class="profile-dropdown" id="profile-dropdown"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <div class="remedies-hero">
+    <div class="hero-badge-pill">🌿 Nature's Skincare</div>
+    <h1>Natural <span>Skin Remedies</span></h1>
+    <p>Time-tested ingredients from your kitchen that nourish, heal, and protect your skin — naturally.</p>
+  </div>
+
+  <section class="remedies-section">
+    <div class="container">
+      <div class="remedies-grid" id="remedies-grid"></div>
+    </div>
+  </section>
+
+  <div class="remedies-disclaimer">
+    🌿 These are traditional home remedies for general skin wellness. Always do a patch test before applying anything new. Consult a doctor for medical skin conditions.
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="year"></span> Skin Nutrients Scanner — Educational tool. Not a substitute for medical advice.</p>
+  <p style="margin-top: 0.5rem; font-size: 0.9rem; color: #94a3b8;">Made with <span style="color: #ef4444;">❤</span> by Subh Laxmi</p>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const remedies = [
+  {
+    name: "Turmeric",
+    emoji: "🟡",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Turmeric_roots.jpg/320px-Turmeric_roots.jpg",
+    color: "#f59e0b",
+    benefits: [
+      "Powerful anti-inflammatory — reduces redness and swelling",
+      "Natural antiseptic that fights acne-causing bacteria",
+      "Brightens skin tone and fades dark spots over time",
+      "Rich in antioxidants that slow skin aging",
+      "Helps heal wounds and reduce scarring",
+      "Soothes eczema and psoriasis flare-ups"
+    ]
+  },
+  {
+    name: "Aloe Vera",
+    emoji: "🌵",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Aloe_vera_flower_inset.png/320px-Aloe_vera_flower_inset.png",
+    color: "#10b981",
+    benefits: [
+      "Deep moisturizer — hydrates without making skin oily",
+      "Soothes sunburn and reduces redness instantly",
+      "Speeds up healing of cuts, burns, and rashes",
+      "Reduces acne and controls excess oil production",
+      "Lightens blemishes and evens out skin tone",
+      "Calms irritated and sensitive skin"
+    ]
+  },
+  {
+    name: "Honey",
+    emoji: "🍯",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Runny_hunny.jpg/320px-Runny_hunny.jpg",
+    color: "#d97706",
+    benefits: [
+      "Natural humectant — locks moisture into the skin",
+      "Antibacterial properties fight acne and breakouts",
+      "Gentle exfoliant that removes dead skin cells",
+      "Reduces inflammation and soothes irritated skin",
+      "Helps fade acne scars and hyperpigmentation",
+      "Creates a protective barrier against environmental damage"
+    ]
+  },
+  {
+    name: "Milk Cream (Malai)",
+    emoji: "🥛",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Milk_cream.jpg/320px-Milk_cream.jpg",
+    color: "#f8fafc",
+    benefits: [
+      "Rich in lactic acid — gently exfoliates and brightens skin",
+      "Deep moisturizer that softens dry and rough skin",
+      "Reduces tan and lightens dark patches naturally",
+      "Soothes sunburn and skin irritation",
+      "Improves skin texture and gives a natural glow",
+      "Contains vitamins A and D that nourish skin cells"
+    ]
+  },
+  {
+    name: "Chandan (Sandalwood)",
+    emoji: "🪵",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Sandalwood_paste.jpg/320px-Sandalwood_paste.jpg",
+    color: "#92400e",
+    benefits: [
+      "Natural cooling agent — soothes heat rashes and sunburn",
+      "Antiseptic properties help treat pimples and acne",
+      "Reduces excess oil and tightens open pores",
+      "Brightens complexion and reduces dark spots",
+      "Anti-aging — reduces fine lines and wrinkles",
+      "Calms skin inflammation and allergic reactions"
+    ]
+  },
+  {
+    name: "Rice Water",
+    emoji: "🍚",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Rice_water.jpg/320px-Rice_water.jpg",
+    color: "#e2e8f0",
+    benefits: [
+      "Rich in inositol — repairs damaged skin and reduces pores",
+      "Brightens skin tone and reduces dullness",
+      "Natural toner that tightens and firms skin",
+      "Soothes irritation, redness, and eczema symptoms",
+      "Protects skin from UV damage and environmental stress",
+      "Improves skin elasticity and delays signs of aging"
+    ]
+  },
+  {
+    name: "Rose Water",
+    emoji: "🌹",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Rose_water.jpg/320px-Rose_water.jpg",
+    color: "#f43f5e",
+    benefits: [
+      "Natural toner — balances skin's pH level",
+      "Anti-inflammatory — reduces redness and puffiness",
+      "Hydrates and refreshes skin throughout the day",
+      "Removes excess oil and dirt from pores",
+      "Soothes skin conditions like eczema and rosacea",
+      "Mild antiseptic that helps prevent acne breakouts"
+    ]
+  },
+  {
+    name: "Yogurt",
+    emoji: "🫙",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Muesli_with_yogurt.jpg/320px-Muesli_with_yogurt.jpg",
+    color: "#f1f5f9",
+    benefits: [
+      "Contains lactic acid — natural exfoliant for glowing skin",
+      "Moisturizes and softens dry, flaky skin",
+      "Reduces tan and lightens skin tone naturally",
+      "Probiotic properties balance skin's microbiome",
+      "Soothes sunburn and reduces skin inflammation",
+      "Tightens pores and improves overall skin texture"
+    ]
+  },
+  {
+    name: "Neem",
+    emoji: "🌿",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Neem_leaves.jpg/320px-Neem_leaves.jpg",
+    color: "#16a34a",
+    benefits: [
+      "Powerful antibacterial — kills acne-causing bacteria",
+      "Antifungal properties treat ringworm and skin infections",
+      "Reduces inflammation and soothes irritated skin",
+      "Controls excess oil production and prevents breakouts",
+      "Fades acne scars and dark spots over time",
+      "Natural blood purifier that improves skin from within"
+    ]
+  },
+  {
+    name: "Coconut Oil",
+    emoji: "🥥",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Coconut_oil_in_jar.jpg/320px-Coconut_oil_in_jar.jpg",
+    color: "#fef3c7",
+    benefits: [
+      "Deep moisturizer — penetrates skin layers for lasting hydration",
+      "Lauric acid fights bacteria and reduces acne",
+      "Reduces inflammation and soothes dry, cracked skin",
+      "Natural makeup remover that doesn't strip skin",
+      "Improves skin barrier function and reduces water loss",
+      "Antioxidants protect skin from free radical damage"
+    ]
+  },
+  {
+    name: "Lemon",
+    emoji: "🍋",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Lemon.jpg/320px-Lemon.jpg",
+    color: "#fde047",
+    benefits: [
+      "Natural bleaching agent — lightens dark spots and tan",
+      "High vitamin C content boosts collagen production",
+      "Astringent properties tighten pores and reduce oiliness",
+      "Antibacterial — helps treat acne and pimples",
+      "Exfoliates dead skin cells for a brighter complexion",
+      "⚠ Always dilute before use — can cause sensitivity in direct sunlight"
+    ]
+  },
+  {
+    name: "Cucumber",
+    emoji: "🥒",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/A_small_cup_of_coffee.JPG/320px-A_small_cup_of_coffee.JPG",
+    color: "#4ade80",
+    benefits: [
+      "96% water content — intensely hydrates and refreshes skin",
+      "Reduces puffiness and dark circles around eyes",
+      "Cooling effect soothes sunburn and heat rashes",
+      "Silica content improves skin elasticity and firmness",
+      "Reduces inflammation and calms irritated skin",
+      "Natural toner that minimizes pores and controls oil"
+    ]
+  }
+];
+
+const grid = document.getElementById('remedies-grid');
+
+remedies.forEach(r => {
+  const card = document.createElement('div');
+  card.className = 'remedy-card';
+  card.innerHTML = `
+    <div class="remedy-img-wrap">
+      <img src="${r.image}" alt="${r.name}" loading="lazy" onerror="this.parentElement.innerHTML='<div class=remedy-img-fallback>${r.emoji}</div>'" />
+      <div class="remedy-emoji-badge">${r.emoji}</div>
+    </div>
+    <div class="remedy-body">
+      <h3 class="remedy-name" style="color:${r.color === '#f8fafc' || r.color === '#e2e8f0' || r.color === '#f1f5f9' ? '#e2e8f0' : r.color}">${r.name}</h3>
+      <ul class="remedy-benefits">
+        ${r.benefits.map(b => `<li>${b}</li>`).join('')}
+      </ul>
+    </div>
+  `;
+  grid.appendChild(card);
+});
+</script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 700,
+    easing: 'ease-out-cubic',
+    once: true,
+    offset: 80
+  });
+</script>
+<script src="js/back-to-top.js"></script>
+<script src="js/theme-toggle.js"></script>
+<script src="js/profile.js?v=5"></script>
+</body>
+</html>

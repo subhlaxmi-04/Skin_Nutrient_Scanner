@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skin Nutrients Scanner — Skin Nutrient Deficiency Identifier</title>
+  <meta name="description" content="Skin Nutrients Scanner — find which vitamin or mineral your skin may be missing. Educational tool for students." />
+  <meta name="author" content="Skin Nutrients Scanner" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=5" />
+  <link rel="stylesheet" href="css/layout.css?v=5" />
+  <link rel="stylesheet" href="css/hero.css?v=5" />
+  <link rel="stylesheet" href="css/detect.css?v=5" />
+  <link rel="stylesheet" href="css/features.css?v=5" />
+  <link rel="stylesheet" href="css/splash-screen.css?v=5" />
+  <link rel="stylesheet" href="css/theme.css?v=5" />
+  <link rel="stylesheet" href="css/polish.css?v=1" />
+  <link rel="stylesheet" href="css/animations.css?v=1" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+</head>
+<body>
+<div class="scroll-progress-bar"></div>
+<div class="splash-screen" id="splash">
+  <div class="splash-logo">🥗</div>
+  <div class="splash-text">Skin Nutrients Scanner</div>
+  <div class="progress-bar-container">
+    <div class="progress-bar"></div>
+  </div>
+  <div class="bouncing-dots">
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+  </div>
+</div>
+<script src="js/branding.js?v=3"></script>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">🥗</div>
+      Skin Nutrients <span class="accent">Scanner</span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="scanner.html">Scanner</a>
+      <a href="diseases.html">Nutrient Deficiencies</a>
+      <a href="causes.html">Causes</a>
+      <a href="remedies.html">Natural Remedies</a>
+      <a href="project-details.html">Project Details</a>
+    </nav>
+    <div class="header-right">
+      <a href="scanner.html" class="btn-scan">Start scan →</a>
+      <div class="theme-toggle" title="Toggle dark/light mode">
+        <span class="toggle-icon toggle-icon-dark active">DARK</span>
+        <span class="toggle-icon toggle-icon-light">/</span>
+        <span class="toggle-icon toggle-icon-light">LIGHT</span>
+      </div>
+      <div style="position:relative;">
+        <button class="profile-btn" id="profile-btn" aria-label="Profile">?</button>
+        <div class="profile-dropdown" id="profile-dropdown"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="hero-inner">
+
+      <div class="hero-badge">✦ Educational nutrient tool</div>
+
+      <h1 data-aos="fade-up">
+        Welcome to <span class="gradient-text">Skin Nutrients Scanner</span>
+      </h1>
+
+      <p class="hero-sub" data-aos="fade-up" data-aos-delay="100">
+        Your smart companion for skin health through nutrition. Describe your skin symptoms and discover which vitamin or mineral deficiency might be affecting you — plus foods that can help.
+      </p>
+
+      <div class="hero-pills">
+        <div class="hero-pill">🥗 Nutrient deficiency scan</div>
+        <div class="hero-pill">📋 Foods to improve skin</div>
+        <div class="hero-pill">🔒 100% private — no uploads</div>
+        <div class="hero-pill">⚡ Results in seconds</div>
+      </div>
+
+      <div class="hero-actions">
+        <a href="scanner.html" class="btn-primary">⬆ Start Nutrient Scan</a>
+        <a href="diseases.html" class="btn-outline">View deficiencies →</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="stat-num">8</div>
+          <div class="stat-label">Nutrients covered</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-num">Iron</div>
+          <div class="stat-label">Protein · Zinc · Mg + more</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-num">2s</div>
+          <div class="stat-label">Instant results</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-num">0</div>
+          <div class="stat-label">Data collected</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="year"></span> Skin Nutrients Scanner — Educational tool for students. Not a substitute for medical advice.</p>
+  <p style="margin-top: 0.5rem; font-size: 0.9rem; color: #94a3b8;">Made with <span style="color: #ef4444;">❤</span> by Subh Laxmi</p>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 700,
+    easing: 'ease-out-cubic',
+    once: true,
+    offset: 80
+  });
+</script>
+<script src="js/theme-toggle.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 700,
+    easing: 'ease-out-cubic',
+    once: true,
+    offset: 80
+  });
+</script>
+<script src="js/back-to-top.js"></script>
+<script src="js/theme-toggle.js"></script>
+<script src="js/profile.js?v=5"></script>
+</body>
+</html>

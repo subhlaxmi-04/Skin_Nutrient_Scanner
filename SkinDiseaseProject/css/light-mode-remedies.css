@@ -1,0 +1,99 @@
+/* REMEDIES PAGE - LIGHT MODE COMPLETE OVERRIDE */
+body.light-mode {
+  background: #f8f6ff !important;
+  color: #2d1b4e !important;
+}
+
+body.light-mode main {
+  background: #f8f6ff !important;
+}
+
+body.light-mode .remedies-hero {
+  background: linear-gradient(180deg, #f8f6ff 0%, #ede9fe 100%) !important;
+}
+
+body.light-mode .remedies-hero::before {
+  background: rgba(16, 185, 129, 0.15) !important;
+}
+
+body.light-mode .remedies-hero h1 {
+  color: #2d1b4e !important;
+  font-weight: 800 !important;
+}
+
+body.light-mode .remedies-hero h1 span {
+  background: linear-gradient(135deg, #10b981, #059669) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+}
+
+body.light-mode .remedies-hero p {
+  color: #4a3861 !important;
+  font-weight: 500 !important;
+}
+
+body.light-mode .hero-badge-pill {
+  background: #d1fae5 !important;
+  color: #059669 !important;
+  border-color: #a7f3d0 !important;
+}
+
+body.light-mode .remedies-section {
+  background: #f8f6ff !important;
+}
+
+body.light-mode .remedy-card {
+  background: #ffffff !important;
+  border: 2px solid #d1fae5 !important;
+  color: #2d1b4e !important;
+  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.1) !important;
+}
+
+body.light-mode .remedy-card:hover {
+  background: #faf8ff !important;
+  border-color: #a7f3d0 !important;
+  box-shadow: 0 4px 16px rgba(16, 185, 129, 0.15) !important;
+}
+
+body.light-mode .remedy-img-wrap {
+  background: #f0fdf4 !important;
+}
+
+body.light-mode .remedy-img-fallback {
+  background: linear-gradient(135deg, #d1fae5, #f0fdf4) !important;
+  color: #059669 !important;
+}
+
+body.light-mode .remedy-emoji-badge {
+  background: #ffffff !important;
+  border-color: #a7f3d0 !important;
+  color: #059669 !important;
+  font-weight: 700 !important;
+}
+
+body.light-mode .remedy-name {
+  color: #2d1b4e !important;
+  font-weight: 800 !important;
+}
+
+body.light-mode .remedy-benefits li {
+  color: #4a3861 !important;
+  font-weight: 500 !important;
+}
+
+body.light-mode .remedy-benefits li::before {
+  color: #10b981 !important;
+  font-weight: 800 !important;
+}
+
+body.light-mode .remedies-disclaimer {
+  background: #f0fdf4 !important;
+  border-color: #86efac !important;
+  color: #15803d !important;
+  font-weight: 500 !important;
+}
+
+body.light-mode .container {
+  background: #f8f6ff !important;
+}

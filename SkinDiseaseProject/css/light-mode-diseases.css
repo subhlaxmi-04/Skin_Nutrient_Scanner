@@ -1,0 +1,116 @@
+/* DISEASES PAGE - LIGHT MODE COMPLETE OVERRIDE */
+body.light-mode {
+  background: #f8f6ff !important;
+  color: #2d1b4e !important;
+}
+
+body.light-mode main {
+  background: #f8f6ff !important;
+}
+
+body.light-mode .diseases-hero {
+  background: linear-gradient(180deg, #f8f6ff 0%, #ede9fe 100%) !important;
+}
+
+body.light-mode .diseases-hero::before {
+  background: rgba(168, 85, 247, 0.15) !important;
+}
+
+body.light-mode .diseases-hero h1 {
+  color: #2d1b4e !important;
+  font-weight: 800 !important;
+}
+
+body.light-mode .diseases-hero h1 span {
+  background: linear-gradient(135deg, #a855f7, #7c3aed) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+}
+
+body.light-mode .diseases-hero p {
+  color: #4a3861 !important;
+  font-weight: 500 !important;
+}
+
+body.light-mode .hero-badge-pill {
+  background: #e9d5ff !important;
+  color: #7c3aed !important;
+  border-color: #d8b4fe !important;
+}
+
+body.light-mode .diseases-section {
+  background: #f8f6ff !important;
+}
+
+body.light-mode .disease-card {
+  background: #ffffff !important;
+  border: 2px solid #e9d5ff !important;
+  color: #2d1b4e !important;
+  box-shadow: 0 2px 8px rgba(168, 85, 247, 0.1) !important;
+}
+
+body.light-mode .disease-card:hover {
+  background: #faf8ff !important;
+  border-color: #d8b4fe !important;
+  box-shadow: 0 4px 16px rgba(168, 85, 247, 0.15) !important;
+}
+
+body.light-mode .disease-header {
+  color: #2d1b4e !important;
+}
+
+body.light-mode .disease-name {
+  color: #2d1b4e !important;
+  font-weight: 700 !important;
+}
+
+body.light-mode .disease-tag {
+  color: #7c3aed !important;
+  background: #f3e8ff !important;
+  font-weight: 500 !important;
+}
+
+body.light-mode .disease-desc {
+  color: #4a3861 !important;
+  line-height: 1.6 !important;
+}
+
+body.light-mode .nutrient-section-title {
+  color: #2d1b4e !important;
+  font-weight: 700 !important;
+}
+
+body.light-mode .nutrient-list li {
+  color: #4a3861 !important;
+  font-weight: 500 !important;
+}
+
+body.light-mode .nutrient-list li::before {
+  color: #7c3aed !important;
+  font-weight: 800 !important;
+}
+
+body.light-mode .nutrient-foods li::before {
+  color: #059669 !important;
+  font-weight: 800 !important;
+}
+
+body.light-mode .diseases-cta {
+  background: #f8f6ff !important;
+}
+
+body.light-mode .diseases-cta p {
+  color: #4a3861 !important;
+  font-weight: 500 !important;
+}
+
+body.light-mode .photo-wrap {
+  background: #ede9fe !important;
+}
+
+body.light-mode .container {
+  background: #f8f6ff !important;
+}
+
+

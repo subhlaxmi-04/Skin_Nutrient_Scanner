@@ -1,0 +1,53 @@
+/* ── How it works ── */
+.features-section { padding: 4rem 1.5rem; background: rgba(30,27,75,0.3); }
+
+.features-grid {
+  display: grid; grid-template-columns: repeat(3,1fr);
+  gap: 1.5rem; margin-top: 2.5rem;
+}
+.feature-card {
+  border: 1px solid var(--border); border-radius: 1rem;
+  background: var(--card); padding: 1.75rem;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.2s, border-color 0.2s;
+}
+.feature-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(168,85,247,0.35);
+}
+.feature-icon {
+  width: 48px; height: 48px; border-radius: 0.75rem;
+  background: var(--gradient-hero); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem; margin-bottom: 1rem;
+  box-shadow: 0 0 16px rgba(168,85,247,0.35);
+}
+.feature-card h3 { font-size: 1rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--foreground); }
+.feature-card p  { font-size: 0.875rem; color: var(--muted); line-height: 1.6; }
+
+/* ── CTA Banner ── */
+.cta-section { padding: 0 1.5rem 4rem; }
+.cta-banner {
+  background: linear-gradient(135deg, #1e1b4b, #2d1060);
+  border: 1px solid rgba(168,85,247,0.25);
+  color: #fff; border-radius: 1.5rem; padding: 3rem;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 2rem; box-shadow: 0 4px 30px rgba(0,0,0,0.4);
+}
+.cta-banner h2 { font-size: 1.75rem; font-weight: 700; margin-bottom: 0.5rem; }
+.cta-banner p  { opacity: 0.7; max-width: 480px; font-size: 0.95rem; }
+
+.btn-white {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: var(--gradient-hero); color: #fff;
+  padding: 0.8rem 1.75rem; border-radius: 999px;
+  font-size: 0.875rem; font-weight: 600; white-space: nowrap;
+  box-shadow: 0 4px 16px rgba(168,85,247,0.4);
+  transition: opacity 0.2s, transform 0.2s;
+}
+.btn-white:hover { opacity: 0.9; transform: translateY(-1px); }
+
+@media (max-width: 768px) {
+  .features-grid { grid-template-columns: 1fr; }
+  .cta-banner { flex-direction: column; text-align: center; }
+}

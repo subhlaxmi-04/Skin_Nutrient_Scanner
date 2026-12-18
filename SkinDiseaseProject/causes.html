@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Skin Nutrients Scanner — Discover what causes common skin problems and which nutrients are missing." />
+  <meta name="author" content="Skin Nutrients Scanner" />
+  <title>Skin Nutrients Scanner — Causes of Skin Problems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=5" />
+  <link rel="stylesheet" href="css/layout.css?v=5" />
+  <link rel="stylesheet" href="css/causes.css?v=5" />
+  <link rel="stylesheet" href="css/splash-screen.css?v=5" />
+  <link rel="stylesheet" href="css/theme.css?v=5" />
+  <link rel="stylesheet" href="css/light-mode-causes.css?v=5" />
+  <link rel="stylesheet" href="css/polish.css?v=1" />
+  <link rel="stylesheet" href="css/animations.css?v=1" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+</head>
+<body>
+<div class="scroll-progress-bar"></div>
+<div class="splash-screen" id="splash">
+  <div class="splash-logo">🥗</div>
+  <div class="splash-text">Skin Nutrients Scanner</div>
+  <div class="progress-bar-container">
+    <div class="progress-bar"></div>
+  </div>
+  <div class="bouncing-dots">
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+  </div>
+</div>
+<script src="js/branding.js?v=3"></script>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">🥗</div>
+      Skin Nutrients <span class="accent">Scanner</span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="scanner.html">Scanner</a>
+      <a href="diseases.html">Nutrient Deficiencies</a>
+      <a href="causes.html" class="active">Causes</a>
+      <a href="remedies.html">Natural Remedies</a>
+      <a href="project-details.html">Project Details</a>
+    </nav>
+    <div class="header-right">
+      <a href="scanner.html" class="btn-scan">Start scan →</a>
+      <div class="theme-toggle" title="Toggle dark/light mode">
+        <span class="toggle-icon toggle-icon-dark active">DARK</span>
+        <span class="toggle-icon toggle-icon-light">/</span>
+        <span class="toggle-icon toggle-icon-light">LIGHT</span>
+      </div>
+      <div style="position:relative;">
+        <button class="profile-btn" id="profile-btn" aria-label="Profile">?</button>
+        <div class="profile-dropdown" id="profile-dropdown"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <div class="causes-hero">
+    <div class="hero-badge" style="display:inline-flex;align-items:center;gap:0.4rem;background:rgba(99,102,241,0.15);color:#a5b4fc;border:1px solid rgba(99,102,241,0.3);padding:0.3rem 0.9rem;border-radius:999px;font-size:0.78rem;font-weight:500;margin-bottom:1rem;position:relative;">🔬 Educational Guide</div>
+    <h1>What <span>Causes</span> Skin Problems?</h1>
+    <p>Explore common skin conditions, discover which nutrient deficiencies cause them, and learn exactly what foods to eat to fight back.</p>
+
+    <!-- Search Bar -->
+    <div class="search-container">
+      <span class="search-icon">🔍</span>
+      <input
+        type="text"
+        id="cause-search"
+        class="search-input"
+        placeholder="Search a skin problem… e.g. Acne, Dry skin"
+        autocomplete="off"
+      />
+    </div>
+  </div>
+
+  <!-- Tabs Section -->
+  <section class="causes-section">
+    <div class="causes-tabs-container">
+      <div class="causes-tabs" id="causes-tabs"></div>
+      <div class="causes-content" id="causes-content"></div>
+    </div>
+    <p class="causes-disclaimer">
+      🔬 This guide is for educational purposes only. Skin problems can have many causes — always consult a qualified dermatologist for a proper diagnosis and treatment plan.
+    </p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="year"></span> Skin Nutrients Scanner — Educational tool for students. Not a substitute for medical advice.</p>
+  <p style="margin-top: 0.5rem; font-size: 0.9rem; color: #94a3b8;">Made with <span style="color: #ef4444;">❤</span> by Subh Laxmi</p>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const CAUSES_DATA = [
+  {
+    name: "Dry & Flaky Skin",
+    emoji: "🏜️",
+    image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&h=300&fit=crop&crop=face",
+    nutrient: "Vitamin A + Hydration",
+    color: "#f59e0b",
+    cause: "Vitamin A helps skin cells renew and stay moisturised. Without enough, skin loses its ability to retain water, causing flaking, tightness, and rough patches.",
+    foods: ["🥕 Carrots", "🍠 Sweet potato", "🥬 Spinach", "🥚 Eggs", "🥭 Mango", "🫐 Pumpkin"]
+  },
+  {
+    name: "Pale Skin & Dark Circles",
+    emoji: "😶",
+    image: "https://images.unsplash.com/photo-1594824804732-5eaaea6b2b84?w=400&h=300&fit=crop&crop=face",
+    nutrient: "Iron Deficiency",
+    color: "#ef4444",
+    cause: "Iron helps red blood cells carry oxygen to the skin. Low iron levels mean less oxygen reaching skin, causing a pale, washed-out look and dark circles under the eyes due to dilated blood vessels.",
+    foods: ["🥬 Spinach", "🫘 Lentils", "🫘 Chickpeas", "🥩 Red meat", "🌰 Pumpkin seeds", "🥣 Fortified cereals"]
+  },
+  {
+    name: "Acne & Breakouts",
+    emoji: "😣",
+    image: "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?w=400&h=300&fit=crop&crop=face",
+    nutrient: "Zinc + Vitamin A",
+    color: "#a855f7",
+    cause: "Zinc controls oil gland activity and fights bacteria on the skin. Vitamin A regulates skin cell turnover. Deficiencies in both lead to clogged pores, excess sebum, inflammation, and persistent pimples.",
+    foods: ["🌰 Pumpkin seeds", "🥜 Cashews", "🫘 Chickpeas", "🥕 Carrots", "🍠 Sweet potato", "🦪 Shellfish"]
+  },
+  {
+    name: "Slow Wound Healing",
+    emoji: "🩹",
+    image: "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=400&h=300&fit=crop",
+    nutrient: "Vitamin C Deficiency",
+    color: "#f97316",
+    cause: "Vitamin C is essential for building collagen — the protein that holds skin together. Without enough, wounds heal slowly, bruises appear easily, and small cuts can become infected more easily.",
+    foods: ["🍊 Oranges", "🍋 Lemons", "🫑 Bell peppers", "🍓 Strawberries", "🥦 Broccoli", "🫐 Amla (gooseberry)"]
+  },
+  {
+    name: "Dull Skin & Dark Patches",
+    emoji: "🌑",
+    image: "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?w=400&h=300&fit=crop&crop=entropy",
+    nutrient: "Vitamin B12 Deficiency",
+    color: "#6366f1",
+    cause: "Vitamin B12 regulates melanin (skin pigment) production. Low B12 causes uneven pigmentation, dark brown patches especially on the face, hands, and body, and a generally dull complexion.",
+    foods: ["🥛 Milk & yogurt", "🧀 Cheese", "🥚 Eggs", "🐟 Salmon & tuna", "🍗 Chicken", "🥣 Fortified cereals"]
+  },
+  {
+    name: "Skin Redness & Irritation",
+    emoji: "🔴",
+    image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&h=300&fit=crop&crop=entropy",
+    nutrient: "Magnesium Deficiency",
+    color: "#ec4899",
+    cause: "Magnesium helps regulate inflammatory responses in the body. Low magnesium levels cause heightened skin sensitivity, persistent redness, itchy rashes, and increased reactivity to environmental triggers like dust and heat.",
+    foods: ["🥬 Spinach", "🌰 Almonds", "🍌 Bananas", "🥑 Avocado", "🍫 Dark chocolate", "🌾 Whole grains"]
+  },
+  {
+    name: "Puffy Face & Swelling",
+    emoji: "🫠",
+    image: "https://images.unsplash.com/photo-1594824804732-5eaaea6b2b84?w=400&h=300&fit=crop&crop=entropy",
+    nutrient: "Protein + Iodine Deficiency",
+    color: "#14b8a6",
+    cause: "Protein maintains fluid balance in blood vessels. Low protein allows fluid to leak into surrounding tissues. Iodine deficiency leads to an underactive thyroid, which can cause fluid retention and facial puffiness.",
+    foods: ["🥚 Eggs", "🫘 Lentils", "🧀 Paneer & tofu", "🐟 Fish", "🧂 Iodized salt", "🥛 Milk & dairy"]
+  },
+  {
+    name: "Brittle Nails & Hair Fall",
+    emoji: "💇",
+    image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop",
+    nutrient: "Protein + Biotin (B7)",
+    color: "#22c55e",
+    cause: "Hair and nails are made of keratin, a structural protein. Without adequate protein or Biotin (Vitamin B7), hair becomes thin and breaks easily, nails become brittle or spoon-shaped, and new growth is stunted.",
+    foods: ["🥚 Eggs (especially yolk)", "🥜 Peanuts & almonds", "🍠 Sweet potato", "🥑 Avocado", "🫘 Beans", "🐟 Salmon"]
+  },
+  {
+    name: "Rough & Bumpy Skin Texture",
+    emoji: "🪨",
+    image: "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=400&h=300&fit=crop&crop=entropy",
+    nutrient: "Vitamin A + Essential Fatty Acids",
+    color: "#eab308",
+    cause: "Vitamin A controls how fast skin cells replace themselves. Without it, dead cells pile up on the surface creating a rough, bumpy texture. Essential fatty acids (like Omega-3) keep the skin barrier hydrated and smooth.",
+    foods: ["🥕 Carrots", "🐟 Salmon & sardines", "🌰 Walnuts", "🥬 Kale", "🫐 Flaxseeds", "🥚 Eggs"]
+  },
+  {
+    name: "Bleeding Gums & Skin Bruising",
+    emoji: "🩸",
+    image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&h=300&fit=crop&crop=face&sat=-100",
+    nutrient: "Vitamin C (Scurvy)",
+    color: "#dc2626",
+    cause: "Severe Vitamin C deficiency (Scurvy) weakens blood vessel walls because collagen cannot be produced properly. This makes tiny blood vessels fragile, causing gums to bleed easily and bruises to appear on skin from minor bumps.",
+    foods: ["🍊 Citrus fruits", "🫑 Red bell pepper", "🍓 Strawberries", "🥦 Broccoli", "🍅 Tomatoes", "🫐 Kiwi"]
+  },
+  {
+    name: "Hyperpigmentation",
+    emoji: "🫘",
+    image: "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?w=400&h=300&fit=crop&crop=face&sat=-50",
+    nutrient: "Vitamin B12 + Vitamin C",
+    color: "#7c3aed",
+    cause: "Low Vitamin B12 disrupts melanin regulation, causing overproduction of pigment in patches. Vitamin C deficiency also prevents the skin from blocking excess melanin, worsening dark spots and uneven skin tone.",
+    foods: ["🥛 Dairy products", "🥚 Eggs", "🍊 Oranges", "🫑 Bell peppers", "🥬 Dark leafy greens", "🐟 Fish"]
+  },
+  {
+    name: "Oily Skin & Enlarged Pores",
+    emoji: "✨",
+    image: "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?w=400&h=300&fit=crop&crop=face&brightness=10",
+    nutrient: "Zinc + Vitamin B2 (Riboflavin)",
+    color: "#0ea5e9",
+    cause: "Zinc regulates sebaceous (oil) glands. Without enough zinc, glands overproduce sebum, leading to oily skin and visibly enlarged pores. Vitamin B2 deficiency causes skin inflammation that worsens oil production.",
+    foods: ["🌰 Pumpkin seeds", "🦪 Oysters", "🫘 Legumes", "🥛 Dairy", "🍖 Lean meat", "🌾 Whole grains"]
+  }
+];
+
+const grid = document.getElementById('causes-tabs');
+const contentBox = document.getElementById('causes-content');
+const searchInput = document.getElementById('cause-search');
+
+function buildTabs(data) {
+  grid.innerHTML = '';
+  contentBox.innerHTML = '';
+  
+  if (!data.length) {
+    contentBox.innerHTML = '<div class="no-results">😔 No skin conditions found matching your search.</div>';
+    return;
+  }
+
+  // Create tabs
+  data.forEach((c, idx) => {
+    const tab = document.createElement('button');
+    tab.className = `cause-tab ${idx === 0 ? 'active' : ''}`;
+    tab.textContent = c.name;
+    tab.onclick = () => showContent(c, tab);
+    grid.appendChild(tab);
+  });
+
+  // Show first tab content
+  showContent(data[0], grid.querySelector('.cause-tab.active'));
+}
+
+function showContent(cause, tabElement) {
+  // Update active tab
+  document.querySelectorAll('.cause-tab').forEach(t => t.classList.remove('active'));
+  tabElement.classList.add('active');
+
+  // Show content
+  contentBox.innerHTML = `
+    <div class="cause-content-card glow-card">
+      <div class="cause-content-header">
+        <h2>${cause.name}</h2>
+        <div class="cause-badge">⚡ Missing: ${cause.nutrient}</div>
+      </div>
+
+      <div class="cause-detail-section">
+        <div class="cause-detail-title">🔬 What causes it?</div>
+        <p class="cause-desc">${cause.cause}</p>
+      </div>
+
+      <div class="cause-detail-section">
+        <div class="cause-detail-title">🥗 What to eat</div>
+        <ul class="cause-foods">
+          ${cause.foods.map(f => `<li>${f}</li>`).join('')}
+        </ul>
+      </div>
+    </div>
+  `;
+  contentBox.style.display = 'block';
+}
+
+// Initial render
+buildTabs(CAUSES_DATA);
+
+// Live search filter
+searchInput.addEventListener('input', () => {
+  const q = searchInput.value.trim().toLowerCase();
+  if (!q) { buildTabs(CAUSES_DATA); return; }
+  const filtered = CAUSES_DATA.filter(c =>
+    c.name.toLowerCase().includes(q) ||
+    c.nutrient.toLowerCase().includes(q) ||
+    c.cause.toLowerCase().includes(q)
+  );
+  buildTabs(filtered);
+});
+</script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 700,
+    easing: 'ease-out-cubic',
+    once: true,
+    offset: 80
+  });
+</script>
+<script src="js/back-to-top.js"></script>
+<script src="js/theme-toggle.js"></script>
+<script src="js/profile.js?v=5"></script>
+</body>
+</html>
